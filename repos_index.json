@@ -72,7 +72,7 @@
                     "name": "first"
                 }
             ],
-            "last_checked_revision": "5d1fd1665d85247ec311b9338147cc2cf4b2577a\n"
+            "last_checked_revision": "143910a856ade4f8fa9c2ececabc05b9cb26bec0\n"
         },
         {
             "id": 2,
@@ -342,7 +342,7 @@
                     "name": "spandrel"
                 }
             ],
-            "last_checked_revision": "1c0a0c4c26f78c32095ebc7f8af82f5c04fca8c0\n"
+            "last_checked_revision": "feee37d75f1b168768014e4634dcb156ee649c05\n"
         },
         {
             "id": 3,
@@ -366,7 +366,7 @@
             "id": 4,
             "url": "https://github.com/tiangolo/fastapi",
             "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-            "stars": 71918,
+            "stars": 71973,
             "source_graph_repo_id": 37328078,
             "dependencies": [
                 {
@@ -502,7 +502,7 @@
                     "name": "pdm"
                 }
             ],
-            "last_checked_revision": "8b4ce06065d796974c09aa8a93b67dac97437bb7\n"
+            "last_checked_revision": "ba1ac2b1f6689b1588b8bec33eb67d426d03abf1\n"
         },
         {
             "id": 5,
@@ -2504,11 +2504,19 @@
                     "name": "manticoresearch"
                 },
                 {
+                    "id": 8329,
+                    "name": "langchain_milvus"
+                },
+                {
                     "id": 8366,
                     "name": "zep_cloud"
+                },
+                {
+                    "id": 8381,
+                    "name": "rag_milvus"
                 }
             ],
-            "last_checked_revision": "d7f70535babc0fc7351c3382ed3a912f3e8c25bb\n"
+            "last_checked_revision": "d61bdeba25525782ffb89d3cd226e4954d3410b1\n"
         },
         {
             "id": 6,
@@ -2670,7 +2678,7 @@
                     "name": "gguf"
                 }
             ],
-            "last_checked_revision": "0b63ad5eff4d79a5b015c6765efdce210bc476f9\n"
+            "last_checked_revision": "f1b4092ca689299fe5250058836a254fdcf45e56\n"
         },
         {
             "id": 7,
@@ -2942,7 +2950,7 @@
             "id": 8,
             "url": "https://github.com/getsentry/sentry",
             "description": "Developer-first error tracking and performance monitoring",
-            "stars": 37188,
+            "stars": 37198,
             "source_graph_repo_id": 49872,
             "dependencies": [
                 {
@@ -3350,7 +3358,7 @@
                     "name": "flagpole"
                 }
             ],
-            "last_checked_revision": "ccb3c648d0d065bfe84840d1956fb0a9f5ab3544\n"
+            "last_checked_revision": "488e686f5bb0b1edcb64085f6c40accd3381949c\n"
         },
         {
             "id": 9,
@@ -3750,7 +3758,7 @@
             "id": 10,
             "url": "https://github.com/GokuMohandas/Made-With-ML",
             "description": "Learn how to design, develop, deploy and iterate on production-grade ML applications.",
-            "stars": 36067,
+            "stars": 36070,
             "source_graph_repo_id": 37246772,
             "dependencies": [
                 {
@@ -4453,7 +4461,7 @@
             "id": 14,
             "url": "https://github.com/babysor/MockingBird",
             "description": "\ud83d\ude80AI\u62df\u58f0: 5\u79d2\u5185\u514b\u9686\u60a8\u7684\u58f0\u97f3\u5e76\u751f\u6210\u4efb\u610f\u8bed\u97f3\u5185\u5bb9 Clone a voice in 5 seconds to generate arbitrary speech in real-time",
-            "stars": 34061,
+            "stars": 34086,
             "source_graph_repo_id": 55549330,
             "dependencies": [
                 {
@@ -4627,7 +4635,7 @@
             "id": 15,
             "url": "https://github.com/geekcomputers/Python",
             "description": "My Python Examples",
-            "stars": 30195,
+            "stars": 30212,
             "source_graph_repo_id": 51240,
             "dependencies": [
                 {
@@ -5051,7 +5059,7 @@
                     "name": "word2number"
                 }
             ],
-            "last_checked_revision": "b462a57c5a323087b931929adc54c983124e3816\n"
+            "last_checked_revision": "cb4fe793472719abc5fa65c6cca17390b982f8cc\n"
         },
         {
             "id": 16,
@@ -6197,7 +6205,7 @@
                     "name": "pytest_shutil"
                 }
             ],
-            "last_checked_revision": "bbbf51e6a0f258ed33a8114a0a7dfb285c0686dd\n"
+            "last_checked_revision": "ce5a90f2fd0213ec2dbe0122a35a5660cb42e24e\n"
         },
         {
             "id": 17,
@@ -6463,7 +6471,7 @@
                     "name": "mlx_lm"
                 }
             ],
-            "last_checked_revision": "8daf73d3186ed1ddac9f9d867342ea6018d59008\n"
+            "last_checked_revision": "322e9238dd586815ea405ddb70607958773a0464\n"
         },
         {
             "id": 18,
@@ -7157,13 +7165,13 @@
                     "name": "litdata"
                 }
             ],
-            "last_checked_revision": "896c2a656ad2db3278ec11520aed04e378f4462b\n"
+            "last_checked_revision": "98005bbed0b7ded09a4b88c6fb6f72527a451d33\n"
         },
         {
             "id": 21,
             "url": "https://github.com/freqtrade/freqtrade",
             "description": "Free, open source crypto trading bot",
-            "stars": 25866,
+            "stars": 25888,
             "source_graph_repo_id": 36290188,
             "dependencies": [
                 {
@@ -7395,13 +7403,13 @@
                     "name": "freqtrade_client"
                 }
             ],
-            "last_checked_revision": "ddc8999060d20d6e00bbb9cef86ec75e03303f47\n"
+            "last_checked_revision": "9d432baf3d4c1324d61a7183407d599289ccd28c\n"
         },
         {
             "id": 22,
             "url": "https://github.com/gradio-app/gradio",
             "description": "Build and share delightful machine learning apps, all in Python. \ud83c\udf1f Star to support our work!",
-            "stars": 29717,
+            "stars": 29748,
             "source_graph_repo_id": 38815265,
             "dependencies": [
                 {
@@ -7713,7 +7721,7 @@
                     "name": "transformers_js_py"
                 }
             ],
-            "last_checked_revision": "a373b0edd36613a9a6a25a1a2893edd6533a7291\n"
+            "last_checked_revision": "e738e26a5d0f31c60cfd24d47c11dc9d4bc2d1a6\n"
         },
         {
             "id": 23,
@@ -7991,7 +7999,7 @@
                     "name": "langchain_cohere"
                 }
             ],
-            "last_checked_revision": "d3962ae8199ee7afb3ca2fa674fee4ae8f746e33\n"
+            "last_checked_revision": "da9a3c189708b0a7a7829cde8219215eaeb3580b\n"
         },
         {
             "id": 24,
@@ -8661,7 +8669,7 @@
                     "name": "requests_testadapter"
                 }
             ],
-            "last_checked_revision": "ddff9b45848fd2e601e27d9703353d9dffb2893d\n"
+            "last_checked_revision": "df91d1b8497e95c9520fb2f46522384220429011\n"
         },
         {
             "id": 27,
@@ -8763,7 +8771,7 @@
                     "name": "aiohttp_retry"
                 }
             ],
-            "last_checked_revision": "c1d0e7c24a56b0f3ce3b0b451ccd866a5c150ef2\n"
+            "last_checked_revision": "edaace9323970a4e5df805efe2f1cda70e121fde\n"
         },
         {
             "id": 28,
@@ -9837,13 +9845,13 @@
                     "name": "stdlibs"
                 }
             ],
-            "last_checked_revision": "b36c713279b844c59611e426dadd45a1c3380281\n"
+            "last_checked_revision": "531ae5227cb415b5c25b7a1f1beb74c808c937f9\n"
         },
         {
             "id": 29,
             "url": "https://github.com/mlflow/mlflow",
             "description": "Open source platform for the machine learning lifecycle",
-            "stars": 17476,
+            "stars": 17483,
             "source_graph_repo_id": 36559358,
             "dependencies": [
                 {
@@ -10403,7 +10411,7 @@
                     "name": "custom_model"
                 }
             ],
-            "last_checked_revision": "358886800f91607c0e4847b33f07b4ab67fab3e2\n"
+            "last_checked_revision": "3cbc62e686496beb3a32fa712967ee86d48e461c\n"
         },
         {
             "id": 30,
@@ -11417,7 +11425,7 @@
                     "name": "markdown"
                 }
             ],
-            "last_checked_revision": "71f634668c43a542f59a98ce96c8f2cd1599e85d\n"
+            "last_checked_revision": "7e2c519bb107cc3ffae612d60564fa04f86488e2\n"
         },
         {
             "id": 33,
@@ -11571,7 +11579,7 @@
             "id": 35,
             "url": "https://github.com/tiangolo/full-stack-fastapi-template",
             "description": "Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more.",
-            "stars": 23621,
+            "stars": 23664,
             "source_graph_repo_id": 37723565,
             "dependencies": [
                 {
@@ -11673,7 +11681,7 @@
             "id": 36,
             "url": "https://github.com/PrefectHQ/prefect",
             "description": "Prefect is a workflow orchestration tool empowering developers to build, observe, and react to data pipelines",
-            "stars": 12890,
+            "stars": 14905,
             "source_graph_repo_id": 37910275,
             "dependencies": [
                 {
@@ -11859,6 +11867,10 @@
                 {
                     "id": 531,
                     "name": "opentelemetry"
+                },
+                {
+                    "id": 538,
+                    "name": "pydantic_settings"
                 },
                 {
                     "id": 539,
@@ -12053,6 +12065,10 @@
                     "name": "dbt"
                 },
                 {
+                    "id": 3664,
+                    "name": "pydantic_extra_types"
+                },
+                {
                     "id": 6666,
                     "name": "gh_util"
                 },
@@ -12133,7 +12149,7 @@
                     "name": "prefect_aws"
                 }
             ],
-            "last_checked_revision": "4ebedad784b8e5796d05bd21f467991df36ce7cf\n"
+            "last_checked_revision": "a7dd49900fc7924d7f509b342aa717ea16aedbde\n"
         },
         {
             "id": 37,
@@ -12511,13 +12527,13 @@
                     "name": "dsine"
                 }
             ],
-            "last_checked_revision": "97c8598c8be6c369d7757d75c0d1c823e034f36e\n"
+            "last_checked_revision": "c91dbe5c3b9377854239310311715b060de82ff1\n"
         },
         {
             "id": 38,
             "url": "https://github.com/jina-ai/clip-as-service",
             "description": "\ud83c\udfc4 Scalable embedding, reasoning, ranking for images and sentences with CLIP",
-            "stars": 12234,
+            "stars": 12237,
             "source_graph_repo_id": 37066110,
             "dependencies": [
                 {
@@ -12643,7 +12659,7 @@
             "id": 39,
             "url": "https://github.com/edgedb/edgedb",
             "description": "A graph-relational database with declarative schema, built-in migration system, and a next-generation query language",
-            "stars": 12657,
+            "stars": 12660,
             "source_graph_repo_id": 36205448,
             "dependencies": [
                 {
@@ -12807,7 +12823,7 @@
                     "name": "async_solipsism"
                 }
             ],
-            "last_checked_revision": "37317eaef98c89d57392ebc2d966c8a7f7036d5d\n"
+            "last_checked_revision": "11a495da932d1b82d9b5f763ca960607c62d3912\n"
         },
         {
             "id": 40,
@@ -13023,7 +13039,7 @@
                     "name": "mlc_llm"
                 }
             ],
-            "last_checked_revision": "f2db8e41a4dce21d34dca7f45f63c5aa1c6cadb2\n"
+            "last_checked_revision": "6c317013997a25ca06b44b17734a02a4cc2993b4\n"
         },
         {
             "id": 42,
@@ -13353,7 +13369,7 @@
                     "name": "langchain_chroma"
                 }
             ],
-            "last_checked_revision": "11c874cd968392fab4ad6d19d32457e618febaf2\n"
+            "last_checked_revision": "a112d72fc199fe702a01aa6bce7f293d2c904478\n"
         },
         {
             "id": 43,
@@ -13699,7 +13715,7 @@
                     "name": "pelican"
                 }
             ],
-            "last_checked_revision": "af29e9be49803be1f40664b57c4ea058bab43bae\n"
+            "last_checked_revision": "9db02989818d5b30957b977c9f21ea2f3720d861\n"
         },
         {
             "id": 46,
@@ -13893,7 +13909,7 @@
                     "name": "rxconfig"
                 }
             ],
-            "last_checked_revision": "7c2056e96071f6e562365ff6d6dfdf6a8ba6a4fb\n"
+            "last_checked_revision": "93de4070078481449aaa026d669a686831589fc1\n"
         },
         {
             "id": 47,
@@ -13989,13 +14005,13 @@
                     "name": "aiohttp"
                 }
             ],
-            "last_checked_revision": "3ac3bbe3bff44c9773014e6c822cb3e43c25406a\n"
+            "last_checked_revision": "99ec97921d56194019e2b1c1bd49d4eb90555e54\n"
         },
         {
             "id": 49,
             "url": "https://github.com/tiangolo/sqlmodel",
             "description": "SQL databases in Python, designed for simplicity, compatibility, and robustness.",
-            "stars": 13210,
+            "stars": 13230,
             "source_graph_repo_id": 55636527,
             "dependencies": [
                 {
@@ -14409,6 +14425,10 @@
                     "name": "flaky"
                 },
                 {
+                    "id": 1680,
+                    "name": "pytest_bdd"
+                },
+                {
                     "id": 1683,
                     "name": "structlog"
                 },
@@ -14453,13 +14473,13 @@
                     "name": "pyproject_parser"
                 }
             ],
-            "last_checked_revision": "9fe7eff42ca55f7ad4350319a249e4845080000d\n"
+            "last_checked_revision": "15aa4217bd6147db0232d802e1470831a63d3749\n"
         },
         {
             "id": 51,
             "url": "https://github.com/PaddlePaddle/PaddleNLP",
             "description": "\ud83d\udc51 Easy-to-use and powerful NLP and LLM library with \ud83e\udd17 Awesome model zoo, supporting wide-range of NLP tasks from research to industrial applications, including \ud83d\uddc2Text Classification,  \ud83d\udd0d Neural Search, \u2753 Question Answering, \u2139\ufe0f Information Extraction, \ud83d\udcc4 Document Intelligence, \ud83d\udc8c Sentiment Analysis etc.",
-            "stars": 11554,
+            "stars": 11565,
             "source_graph_repo_id": 42982149,
             "dependencies": [
                 {
@@ -15451,7 +15471,7 @@
                     "name": "paddle_xpu_nn"
                 }
             ],
-            "last_checked_revision": "d4edd19194aef7ce8f9fee936395bc279b2fd606\n"
+            "last_checked_revision": "c1cfe631df59d6273f8736843c4142b1805a92d0\n"
         },
         {
             "id": 52,
@@ -15675,7 +15695,7 @@
             "id": 53,
             "url": "https://github.com/ludwig-ai/ludwig",
             "description": "Low-code framework for building custom LLMs, neural networks, and other AI models",
-            "stars": 10891,
+            "stars": 10892,
             "source_graph_repo_id": 37625913,
             "dependencies": [
                 {
@@ -15977,7 +15997,7 @@
             "id": 54,
             "url": "https://github.com/laramies/theHarvester",
             "description": "E-mails, subdomains and names Harvester - OSINT ",
-            "stars": 10498,
+            "stars": 10504,
             "source_graph_repo_id": 13615,
             "dependencies": [
                 {
@@ -16083,7 +16103,7 @@
             "id": 55,
             "url": "https://github.com/OpenMined/PySyft",
             "description": "Perform data science on data that remains in someone else's server",
-            "stars": 9299,
+            "stars": 9302,
             "source_graph_repo_id": 1357839,
             "dependencies": [
                 {
@@ -16427,13 +16447,13 @@
                     "name": "sentinels"
                 }
             ],
-            "last_checked_revision": "6e22c551e6f616a612327117572e7f36db44337b\n"
+            "last_checked_revision": "63d76c57e2d57ad606ebcef1effc0c1e02ebeced\n"
         },
         {
             "id": 56,
             "url": "https://github.com/aws/amazon-sagemaker-examples",
             "description": "Example \ud83d\udcd3 Jupyter notebooks that demonstrate how to build, train, and deploy machine learning models using \ud83e\udde0 Amazon SageMaker. ",
-            "stars": 9581,
+            "stars": 9582,
             "source_graph_repo_id": 35715439,
             "dependencies": [
                 {
@@ -17211,7 +17231,7 @@
             "id": 57,
             "url": "https://github.com/messense/aliyundrive-webdav",
             "description": "\u963f\u91cc\u4e91\u76d8 WebDAV \u670d\u52a1",
-            "stars": 9487,
+            "stars": 9495,
             "source_graph_repo_id": 55611101,
             "dependencies": [
                 {
@@ -17305,13 +17325,13 @@
                     "name": "pyroscope"
                 }
             ],
-            "last_checked_revision": "cf55c09bc66ef6227bd5ae97a42efc9ba50b17a2\n"
+            "last_checked_revision": "1a3a8a176156ed7ca561cb7398b146259f9eb0de\n"
         },
         {
             "id": 59,
             "url": "https://github.com/PaddlePaddle/PaddleSpeech",
             "description": "Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award.",
-            "stars": 10310,
+            "stars": 10319,
             "source_graph_repo_id": 35683748,
             "dependencies": [
                 {
@@ -18067,7 +18087,7 @@
             "id": 61,
             "url": "https://github.com/cortexlabs/cortex",
             "description": "Production infrastructure for machine learning at scale",
-            "stars": 7996,
+            "stars": 7997,
             "source_graph_repo_id": 39958573,
             "dependencies": [
                 {
@@ -18341,13 +18361,13 @@
                     "name": "langchain_core"
                 }
             ],
-            "last_checked_revision": "d11f93b744051999adc2cbb463f06d748f039d85\n"
+            "last_checked_revision": "31e9786aaac3b96e988cbd5138e271de590d19bc\n"
         },
         {
             "id": 63,
             "url": "https://github.com/openreplay/openreplay",
             "description": "Session replay and analytics tool you can self-host. Ideal for reproducing issues, co-browsing with users and optimizing your product.",
-            "stars": 8950,
+            "stars": 8957,
             "source_graph_repo_id": 48024106,
             "dependencies": [
                 {
@@ -18539,7 +18559,7 @@
                     "name": "psycopg"
                 }
             ],
-            "last_checked_revision": "37f957a0b676f615b6c548050ba7e74c4fd06d98\n"
+            "last_checked_revision": "15442db2a8406f9c030b0b27b3fb3ed8b019e077\n"
         },
         {
             "id": 64,
@@ -19607,7 +19627,7 @@
             "id": 69,
             "url": "https://github.com/TechEmpower/FrameworkBenchmarks",
             "description": "Source for the TechEmpower Framework Benchmarks project",
-            "stars": 7404,
+            "stars": 7405,
             "source_graph_repo_id": 42124,
             "dependencies": [
                 {
@@ -19967,7 +19987,7 @@
                     "name": "mrhttp"
                 }
             ],
-            "last_checked_revision": "24499ed6d3dd87a8afd8073a2ee8c9bc8f60c886\n"
+            "last_checked_revision": "e865dc4a51120500ec9d61104e6afe88755eac6f\n"
         },
         {
             "id": 70,
@@ -20179,13 +20199,13 @@
                     "name": "happyx"
                 }
             ],
-            "last_checked_revision": "faab1232be44b4d6e4675a668b88ac1b4bb69e35\n"
+            "last_checked_revision": "0e5a5f5a438d64a4875799463ac04ac7aad682bd\n"
         },
         {
             "id": 72,
             "url": "https://github.com/finos/perspective",
             "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
-            "stars": 7620,
+            "stars": 7627,
             "source_graph_repo_id": 35803878,
             "dependencies": [
                 {
@@ -20271,7 +20291,7 @@
             "id": 73,
             "url": "https://github.com/reactive-python/reactpy",
             "description": "It's React, but in Python",
-            "stars": 7686,
+            "stars": 7687,
             "source_graph_repo_id": 41045278,
             "dependencies": [
                 {
@@ -20479,7 +20499,7 @@
             "id": 75,
             "url": "https://github.com/github/codeql",
             "description": "CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security",
-            "stars": 7209,
+            "stars": 7214,
             "source_graph_repo_id": 36573299,
             "dependencies": [
                 {
@@ -21431,13 +21451,13 @@
                     "name": "toolchains_test_utils"
                 }
             ],
-            "last_checked_revision": "c936f964d357097d470c91e96952eb0a9c844c2e\n"
+            "last_checked_revision": "06fd16bbf5efa6089e6a862c56b2d75d13f88d9a\n"
         },
         {
             "id": 76,
             "url": "https://github.com/kingoflolz/mesh-transformer-jax",
             "description": "Model parallel transformers in JAX and Haiku",
-            "stars": 6233,
+            "stars": 6234,
             "source_graph_repo_id": 43214634,
             "dependencies": [
                 {
@@ -21975,7 +21995,7 @@
                     "name": "ollama"
                 }
             ],
-            "last_checked_revision": "ac18363f2d7f043e5982fd768b4dfb01f48b9b82\n"
+            "last_checked_revision": "6f66da4d5e5015cd325f0cf3ea2fd719e5c7dd87\n"
         },
         {
             "id": 78,
@@ -22085,7 +22105,7 @@
                     "name": "clickhouse_connect"
                 }
             ],
-            "last_checked_revision": "1524048433660d9961a0a32c1629b6d7085750c0\n"
+            "last_checked_revision": "805580fda0fa3af7d28982f12865e6b5a1e1a9e4\n"
         },
         {
             "id": 79,
@@ -22539,7 +22559,7 @@
                     "name": "_bentoml_sdk"
                 }
             ],
-            "last_checked_revision": "a6eb3f53ff42e7f6e0b3b93d2e125ecc999f8ca9\n"
+            "last_checked_revision": "1e0f07ebc8bf3f52928e82800c167a7c21679851\n"
         },
         {
             "id": 80,
@@ -22661,7 +22681,7 @@
                     "name": "pytest_lazy_fixtures"
                 }
             ],
-            "last_checked_revision": "0402b70adab62c937fcb647cb3f2d8f2aa08dc19\n"
+            "last_checked_revision": "f3820278b2d52170bf4715e6f13c382fbf17792b\n"
         },
         {
             "id": 81,
@@ -22933,7 +22953,7 @@
             "id": 82,
             "url": "https://github.com/szad670401/HyperLPR",
             "description": "\u57fa\u4e8e\u6df1\u5ea6\u5b66\u4e60\u9ad8\u6027\u80fd\u4e2d\u6587\u8f66\u724c\u8bc6\u522b High Performance Chinese License Plate Recognition Framework.",
-            "stars": 5555,
+            "stars": 5556,
             "source_graph_repo_id": 1512330,
             "dependencies": [
                 {
@@ -23701,7 +23721,7 @@
             "id": 88,
             "url": "https://github.com/jesse-ai/jesse",
             "description": "An advanced crypto trading bot written in Python",
-            "stars": 5289,
+            "stars": 5296,
             "source_graph_repo_id": 38751220,
             "dependencies": [
                 {
@@ -23905,7 +23925,7 @@
             "id": 90,
             "url": "https://github.com/zauberzeug/nicegui",
             "description": "Create web-based user interfaces with Python. The nice way.",
-            "stars": 7753,
+            "stars": 7774,
             "source_graph_repo_id": 55096589,
             "dependencies": [
                 {
@@ -24113,13 +24133,13 @@
                     "name": "langchain_openai"
                 }
             ],
-            "last_checked_revision": "d824acb704c9a486229d3b5484dd8b13241452d0\n"
+            "last_checked_revision": "7a3cfc2c9ed1f6d1532f62db061cd2451861b3b5\n"
         },
         {
             "id": 91,
             "url": "https://github.com/feast-dev/feast",
             "description": "The Open Source Feature Store for Machine Learning",
-            "stars": 5305,
+            "stars": 5309,
             "source_graph_repo_id": 37346145,
             "dependencies": [
                 {
@@ -24415,13 +24435,13 @@
                     "name": "ikvpy"
                 }
             ],
-            "last_checked_revision": "79e11439688650bc5dc62a6fa9a9a6f54c214a50\n"
+            "last_checked_revision": "bf3ada8dbbdf88e10e74cea1837283fe5aedf43b\n"
         },
         {
             "id": 92,
             "url": "https://github.com/refinedev/refine",
             "description": "A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility.",
-            "stars": 25324,
+            "stars": 25361,
             "source_graph_repo_id": 56090578,
             "dependencies": [],
             "last_checked_revision": null
@@ -26155,7 +26175,7 @@
                     "name": "atlassian"
                 }
             ],
-            "last_checked_revision": "6307d09f401c8b9725d7b2565384471d26bcce16\n"
+            "last_checked_revision": "c667060486705084941258c0cd324b345f0e82d3\n"
         },
         {
             "id": 101,
@@ -26263,7 +26283,7 @@
             "id": 102,
             "url": "https://github.com/elastic/elasticsearch-py",
             "description": "Official Python client for Elasticsearch",
-            "stars": 4149,
+            "stars": 4150,
             "source_graph_repo_id": 48877,
             "dependencies": [
                 {
@@ -26455,7 +26475,7 @@
             "id": 104,
             "url": "https://github.com/lepture/authlib",
             "description": "The ultimate Python library in building OAuth, OpenID Connect clients and servers. JWS,JWE,JWK,JWA,JWT included.",
-            "stars": 4322,
+            "stars": 4325,
             "source_graph_repo_id": 35596802,
             "dependencies": [
                 {
@@ -27115,13 +27135,13 @@
                     "name": "dynaconf"
                 }
             ],
-            "last_checked_revision": "88dd2e632d2957f3f38f773bd9958f0c6f284f67\n"
+            "last_checked_revision": "463dc94164123eb9a93f970ff62b146045a8966d\n"
         },
         {
             "id": 107,
             "url": "https://github.com/graviraja/MLOps-Basics",
             "description": "",
-            "stars": 4179,
+            "stars": 4182,
             "source_graph_repo_id": 53541648,
             "dependencies": [
                 {
@@ -27759,7 +27779,7 @@
                     "name": "twisted"
                 }
             ],
-            "last_checked_revision": "eeec421b2f489d2c465bb8ca419b772829b7b16c\n"
+            "last_checked_revision": "09a5ae30602a7a81f6174dae4ba08b93ee7feed2\n"
         },
         {
             "id": 113,
@@ -27925,7 +27945,7 @@
                     "name": "pillow_heif"
                 }
             ],
-            "last_checked_revision": "66a6426d15d230dba370cf7537ac691acb8d6b39\n"
+            "last_checked_revision": "125c3914b3b8143fe7ad1bbd028e77efef57c14a\n"
         },
         {
             "id": 114,
@@ -28181,7 +28201,7 @@
             "id": 115,
             "url": "https://github.com/strawberry-graphql/strawberry",
             "description": "A GraphQL library for Python that leverages type annotations \ud83c\udf53",
-            "stars": 3808,
+            "stars": 3810,
             "source_graph_repo_id": 38023634,
             "dependencies": [
                 {
@@ -28353,7 +28373,7 @@
                     "name": "inline_snapshot"
                 }
             ],
-            "last_checked_revision": "f683b4db9c8ff185e9ed743fc98daaf8117b88bb\n"
+            "last_checked_revision": "5ee16f5a088fecbe43eef9bcbfd30ed72d394ddd\n"
         },
         {
             "id": 116,
@@ -28698,7 +28718,7 @@
                     "name": "FlagEmbedding"
                 }
             ],
-            "last_checked_revision": "d9f5f4ede015249f043a2fbc922598aab4a80807\n"
+            "last_checked_revision": "1e48922bc957fa9df269634c296365af663ee473\n"
         },
         {
             "id": 121,
@@ -28940,7 +28960,7 @@
                     "name": "news"
                 }
             ],
-            "last_checked_revision": "2dcd3c5ff14f1ba414e8a275b47c46327872dd09\n"
+            "last_checked_revision": "fd56800a746fb56ff51f2d3105f04d26a3eb311e\n"
         },
         {
             "id": 122,
@@ -29253,8 +29273,8 @@
         {
             "id": 124,
             "url": "https://github.com/khoj-ai/khoj",
-            "description": "Your AI second brain. Get answers to your questions, whether they be online or in your own notes. Use foundation models or private, local LLMs. Self-host locally or use our cloud instance. Access from Obsidian, Emacs, Desktop app, Web or Whatsapp.",
-            "stars": 7681,
+            "description": "Your AI second brain. Get answers to your questions, whether they be online or in your own notes. Use online AI models (e.g gpt4) or private, local LLMs (e.g llama3). Self-host locally or use our cloud instance. Access from Obsidian, Emacs, Desktop app, Web or Whatsapp.",
+            "stars": 9432,
             "source_graph_repo_id": 56829796,
             "dependencies": [
                 {
@@ -29506,7 +29526,7 @@
                     "name": "cron_descriptor"
                 }
             ],
-            "last_checked_revision": "39faae68c0508e9568091829ae0456d8f72d6fba\n"
+            "last_checked_revision": "7dd72c1d25295df9d241cda2ae2c3cc0b3612094\n"
         },
         {
             "id": 125,
@@ -29952,7 +29972,7 @@
                     "name": "pywikibot"
                 }
             ],
-            "last_checked_revision": "008a91bff00119353416453e7bdd692838bce16e\n"
+            "last_checked_revision": "44d57f1b53dce2a9a19a8f0a361c0289f3f9d4c6\n"
         },
         {
             "id": 128,
@@ -30062,7 +30082,7 @@
                     "name": "commentjson"
                 }
             ],
-            "last_checked_revision": "0177b68a14036f32adc06f3e3596d31f945c31aa\n"
+            "last_checked_revision": "096cab13ca9630f832a8dc80d5615bc162b669d8\n"
         },
         {
             "id": 129,
@@ -31352,7 +31372,7 @@
             "id": 135,
             "url": "https://github.com/holoviz/panel",
             "description": "Panel: The powerful data exploration & web app framework for Python",
-            "stars": 4304,
+            "stars": 4306,
             "source_graph_repo_id": 36685859,
             "dependencies": [
                 {
@@ -31890,6 +31910,10 @@
                     "name": "evaluate"
                 },
                 {
+                    "id": 178,
+                    "name": "peft"
+                },
+                {
                     "id": 182,
                     "name": "wandb"
                 },
@@ -31994,6 +32018,10 @@
                     "name": "multipart"
                 },
                 {
+                    "id": 543,
+                    "name": "peewee"
+                },
+                {
                     "id": 565,
                     "name": "s3fs"
                 },
@@ -32040,6 +32068,10 @@
                 {
                     "id": 799,
                     "name": "xgboost"
+                },
+                {
+                    "id": 808,
+                    "name": "ipywidgets"
                 },
                 {
                     "id": 819,
@@ -32146,6 +32178,10 @@
                     "name": "azureml"
                 },
                 {
+                    "id": 2505,
+                    "name": "prodigy"
+                },
+                {
                     "id": 2836,
                     "name": "whylogs"
                 },
@@ -32226,6 +32262,10 @@
                     "name": "kfp_server_api"
                 },
                 {
+                    "id": 3685,
+                    "name": "argilla"
+                },
+                {
                     "id": 4434,
                     "name": "mlstacks"
                 },
@@ -32254,7 +32294,7 @@
                     "name": "materializers"
                 }
             ],
-            "last_checked_revision": "7f97fdc395155d445b75b33f5f8149676a7651d7\n"
+            "last_checked_revision": "21edd863c0ba53c1110b6f018a07c2d6853cf6d4\n"
         },
         {
             "id": 137,
@@ -32862,7 +32902,7 @@
                     "name": "yahoo_search"
                 }
             ],
-            "last_checked_revision": "02d84db7192c426259b91040ad16ce213433105d\n"
+            "last_checked_revision": "9474ad90b43aeb7ad4162e84b5dae699a9f4b072\n"
         },
         {
             "id": 141,
@@ -33064,7 +33104,7 @@
                     "name": "literalai"
                 }
             ],
-            "last_checked_revision": "126970fa8b33fe5fa8707e0fb54f00069522ca7f\n"
+            "last_checked_revision": "09700cb77d444423578cda31fc9fd0e3bc9cfb66\n"
         },
         {
             "id": 142,
@@ -33188,7 +33228,7 @@
             "id": 143,
             "url": "https://github.com/pantsbuild/pants",
             "description": "The Pants Build System",
-            "stars": 3138,
+            "stars": 3139,
             "source_graph_repo_id": 76555,
             "dependencies": [
                 {
@@ -33364,7 +33404,7 @@
                     "name": "pants_explorer"
                 }
             ],
-            "last_checked_revision": "b761705a49324475bcab90c38f18536797249905\n"
+            "last_checked_revision": "aeefb6b53297e6865555f4014d975b2409b27ff4\n"
         },
         {
             "id": 144,
@@ -33564,13 +33604,13 @@
                     "name": "flask"
                 }
             ],
-            "last_checked_revision": "dcf1433dfef808a9e914847754192bc5a632219d\n"
+            "last_checked_revision": "329f470a0bd2ed3c1f1e43c81a5a7d7bf77b72af\n"
         },
         {
             "id": 146,
             "url": "https://github.com/alpa-projects/alpa",
             "description": "Training and serving large-scale neural networks with auto parallelization.",
-            "stars": 2993,
+            "stars": 2996,
             "source_graph_repo_id": 57483783,
             "dependencies": [
                 {
@@ -33948,13 +33988,13 @@
                     "name": "llamafactory"
                 }
             ],
-            "last_checked_revision": "50912484d33cf7ee2906454fb9d7e68f2ba87bea\n"
+            "last_checked_revision": "97346c1d3d87f0bd5ddcd70ff485f6a8273244aa\n"
         },
         {
             "id": 148,
             "url": "https://github.com/python-gino/gino",
             "description": "GINO Is Not ORM - a Python asyncio ORM on SQLAlchemy core.",
-            "stars": 2650,
+            "stars": 2652,
             "source_graph_repo_id": 1328276,
             "dependencies": [
                 {
@@ -35020,7 +35060,7 @@
                     "name": "dlp"
                 }
             ],
-            "last_checked_revision": "fc9f443e95c87073922d5a01f42bd7a7008cf60f\n"
+            "last_checked_revision": "b2fc6086a67f0e0f6c6b01e81dea89d6b1724a0c\n"
         },
         {
             "id": 152,
@@ -35096,7 +35136,7 @@
             "id": 153,
             "url": "https://github.com/rom1504/img2dataset",
             "description": "Easily turn large sets of image urls to an image dataset. Can download, resize and package 100M urls in 20h on one machine.",
-            "stars": 3339,
+            "stars": 3341,
             "source_graph_repo_id": 55642313,
             "dependencies": [
                 {
@@ -36008,7 +36048,7 @@
             "id": 159,
             "url": "https://github.com/argilla-io/argilla",
             "description": "Argilla is a collaboration platform for AI engineers and domain experts that require high-quality outputs, full data ownership, and overall efficiency.",
-            "stars": 3156,
+            "stars": 3157,
             "source_graph_repo_id": 54591980,
             "dependencies": [
                 {
@@ -36292,7 +36332,7 @@
                     "name": "argilla_server"
                 }
             ],
-            "last_checked_revision": "7ffa89bab908fae18d478c368f6acd17ecc177cb\n"
+            "last_checked_revision": "8714260a39742be223e2a241f300a18cac091dec\n"
         },
         {
             "id": 160,
@@ -36405,7 +36445,7 @@
             "id": 162,
             "url": "https://github.com/kserve/kserve",
             "description": "Standardized Serverless ML Inference Platform on Kubernetes",
-            "stars": 3149,
+            "stars": 3152,
             "source_graph_repo_id": 37936068,
             "dependencies": [
                 {
@@ -36757,6 +36797,10 @@
                     "name": "management_pb2"
                 },
                 {
+                    "id": 2893,
+                    "name": "grpc_testing"
+                },
+                {
                     "id": 6381,
                     "name": "pytest_httpx"
                 },
@@ -36765,7 +36809,7 @@
                     "name": "huggingfaceserver"
                 }
             ],
-            "last_checked_revision": "04c41c21ddafe04be091179c0f9811a10ceac475\n"
+            "last_checked_revision": "c660972ea153a197a483efb23b5c5e036eb4504c\n"
         },
         {
             "id": 163,
@@ -37083,13 +37127,13 @@
                     "name": "fastapi_cache"
                 }
             ],
-            "last_checked_revision": "5248170aef335f46438d6a0796b9c6768aa25d25\n"
+            "last_checked_revision": "c0fc9e075abce8d8a57ce7dcad40afa738877900\n"
         },
         {
             "id": 166,
             "url": "https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker",
             "description": "Docker image with Uvicorn managed by Gunicorn for high-performance FastAPI web applications in Python with performance auto-tuning.",
-            "stars": 2565,
+            "stars": 2568,
             "source_graph_repo_id": 39960131,
             "dependencies": [
                 {
@@ -38371,7 +38415,7 @@
             "id": 171,
             "url": "https://github.com/fluentpython/example-code-2e",
             "description": "Example code for Fluent Python, 2nd edition (O'Reilly 2022) ",
-            "stars": 2985,
+            "stars": 2987,
             "source_graph_repo_id": 39981329,
             "dependencies": [
                 {
@@ -40488,9 +40532,13 @@
                 {
                     "id": 8307,
                     "name": "Websearch"
+                },
+                {
+                    "id": 8382,
+                    "name": "AGiXT"
                 }
             ],
-            "last_checked_revision": "837b042a3d3c675fdc3da08e6617c7e1c52f302a\n"
+            "last_checked_revision": "c19438fe7ae464b993cc8c16e2c0286282f7dba9\n"
         },
         {
             "id": 188,
@@ -40524,7 +40572,7 @@
                     "name": "modules"
                 }
             ],
-            "last_checked_revision": "3eef536b6492904997c64d082c387a2c8fde0a56\n"
+            "last_checked_revision": "29b5bf07010a966c6de11c4fde1db98d1dd3972a\n"
         },
         {
             "id": 189,
@@ -44376,7 +44424,7 @@
                     "name": "syrupy"
                 }
             ],
-            "last_checked_revision": "0bc49f10bf134f931bf36ba5eec9cbcec17b8bfe\n"
+            "last_checked_revision": "23249d67deef69281d3f5ffeeffbd63bcf4da7bd\n"
         },
         {
             "id": 193,
@@ -44568,7 +44616,7 @@
             "id": 194,
             "url": "https://github.com/permitio/opal",
             "description": "Policy and data administration, distribution, and real-time updates on top of Policy Agents (OPA, Cedar, ...)",
-            "stars": 2325,
+            "stars": 2329,
             "source_graph_repo_id": 43391455,
             "dependencies": [
                 {
@@ -44934,7 +44982,7 @@
                     "name": "np_ops"
                 }
             ],
-            "last_checked_revision": "889b329d52b7985da0f76c3e2958fc304bec2a93\n"
+            "last_checked_revision": "70d973915e1a3cdbc742c61fbf879f79f2f80507\n"
         },
         {
             "id": 198,
@@ -45262,7 +45310,7 @@
                     "name": "fdr"
                 }
             ],
-            "last_checked_revision": "228c6bb116ba0a7958dac0114f5759ebd8369674\n"
+            "last_checked_revision": "608f2bad3ec3cb0c27d259fb7574cbb2ebc01e64\n"
         },
         {
             "id": 200,
@@ -45484,13 +45532,13 @@
                     "name": "Pinyin2Hanzi"
                 }
             ],
-            "last_checked_revision": "dd40ef54c0c2a23b3f7b9ba12c037052de3c9a18\n"
+            "last_checked_revision": "8eb89eec866cc28658c96782de6cfc2ca8729ee2\n"
         },
         {
             "id": 201,
             "url": "https://github.com/kingyiusuen/image-to-latex",
             "description": "Convert images of LaTex math equations into LaTex code.",
-            "stars": 1975,
+            "stars": 1977,
             "source_graph_repo_id": 55017053,
             "dependencies": [
                 {
@@ -47396,7 +47444,7 @@
                     "name": "labml_fast_merge"
                 }
             ],
-            "last_checked_revision": "31751dabb481fd0daf5f2b6b30981d50c9ddf469\n"
+            "last_checked_revision": "407e97242b0f0a4c4c4e079d8e8ee0af414179db\n"
         },
         {
             "id": 209,
@@ -47938,7 +47986,7 @@
             "id": 211,
             "url": "https://github.com/cs01/termpair",
             "description": "View and control terminals from your browser with end-to-end encryption \ud83d\udd12",
-            "stars": 1593,
+            "stars": 1594,
             "source_graph_repo_id": 40447459,
             "dependencies": [
                 {
@@ -48208,7 +48256,7 @@
                     "name": "pinecone_datasets"
                 }
             ],
-            "last_checked_revision": "b7225c1d101889ca97f868ecb7165550a19483d6\n"
+            "last_checked_revision": "806ba3f9d81b24b65ceb97db3ab09dc53daf2119\n"
         },
         {
             "id": 215,
@@ -48454,7 +48502,7 @@
                     "name": "groq"
                 }
             ],
-            "last_checked_revision": "41d0f0edf4ba934f36e59a9f3b7e8c1721abeaa8\n"
+            "last_checked_revision": "78d95df6367c6e30d71f8066e1c464b7c893e154\n"
         },
         {
             "id": 216,
@@ -50560,7 +50608,7 @@
                     "name": "pydantic_extra_types"
                 }
             ],
-            "last_checked_revision": "6de9c0f048be304a9210df314d84e1848cceb005\n"
+            "last_checked_revision": "b117ef4efa006b021605eda30c0e585052bd9023\n"
         },
         {
             "id": 229,
@@ -50696,13 +50744,13 @@
                     "name": "jsonpickle"
                 }
             ],
-            "last_checked_revision": "c0409fa8f071903bd51621800f7aad68869687ec\n"
+            "last_checked_revision": "75d7a207713eb633014d1f332d72f196fa966d2a\n"
         },
         {
             "id": 231,
             "url": "https://github.com/BeanieODM/beanie",
             "description": "Asynchronous Python ODM for MongoDB",
-            "stars": 1836,
+            "stars": 1838,
             "source_graph_repo_id": 43223111,
             "dependencies": [
                 {
@@ -50970,7 +51018,7 @@
                     "name": "langchain_milvus"
                 }
             ],
-            "last_checked_revision": "e95f2a16573f8d2dfeff8f49ac1e3829d83a97f5\n"
+            "last_checked_revision": "9b522e0fb18ed018bba2efe488dbed41f0551975\n"
         },
         {
             "id": 234,
@@ -51796,7 +51844,7 @@
                     "name": "openshift_client"
                 }
             ],
-            "last_checked_revision": "a5142e72d740dfd891021e87f8f746e96ccdf38d\n"
+            "last_checked_revision": "80d8f2fb06a9e22424e858fea5df642bcd5a2da9\n"
         },
         {
             "id": 237,
@@ -52196,7 +52244,7 @@
                     "name": "prodigyopt"
                 }
             ],
-            "last_checked_revision": "bf00d689dceb70cc462033b5901d882536d5d544\n"
+            "last_checked_revision": "bb7edbae2074f0c14a2cb7296b49d37989ba44ef\n"
         },
         {
             "id": 241,
@@ -53202,13 +53250,13 @@
                     "name": "fp8_convert"
                 }
             ],
-            "last_checked_revision": "855b9881f07ae0227c9a3773a69b9bd2ec7e4602\n"
+            "last_checked_revision": "7120dd4909599b228692415732688b3d5e77206d\n"
         },
         {
             "id": 246,
             "url": "https://github.com/overmind1980/oeasy-python-tutorial",
             "description": "\u826f\u5fc3\u7684 Python \u6559\u7a0b\uff0c\u9762\u5411\u96f6\u57fa\u7840\u521d\u5b66\u8005\u7b80\u660e\u6613\u61c2\u7684 Python3 \u5165\u95e8\u57fa\u7840\u8bfe\u7a0b\u3002\u5728linux+vim\u751f\u4ea7\u529b\u73af\u5883\u4e0b\uff0c\u4ece\u6d45\u5165\u6df1\uff0c\u4ece\u7b80\u5355\u7a0b\u5e8f\u5b66\u5230\u7f51\u7edc\u722c\u866b\u3002\u53ef\u4ee5\u914d\u5408\u84dd\u6865\u4e91\u4e0a\u5b9e\u9a8c\u73af\u5883\u64cd\u4f5c\u3002",
-            "stars": 1718,
+            "stars": 1720,
             "source_graph_repo_id": 56170389,
             "dependencies": [
                 {
@@ -54128,7 +54176,7 @@
                     "name": "rapidocr_paddle"
                 }
             ],
-            "last_checked_revision": "f275d97dbb8f6e8b343db091ae783bb7ce27ecc4\n"
+            "last_checked_revision": "93e51344b39735eddbe74b071e49fce9b306ff57\n"
         },
         {
             "id": 253,
@@ -54836,7 +54884,7 @@
                     "name": "onedatafilerestclient"
                 }
             ],
-            "last_checked_revision": "bb69316e3d4c385d67cab0a7f2a4d4035057a3f6\n"
+            "last_checked_revision": "32868aa798dcb05913958c99be3ed5b1c0a19cf1\n"
         },
         {
             "id": 255,
@@ -55404,13 +55452,13 @@
                     "name": "tf_keras"
                 }
             ],
-            "last_checked_revision": "8873debdbc68b7d838a35fa011d601a474849412\n"
+            "last_checked_revision": "bb38f9422cb88ba02694c87fb5979cc48ecef8a0\n"
         },
         {
             "id": 261,
             "url": "https://github.com/Checkmk/checkmk",
             "description": "Checkmk - Best-in-class infrastructure & application monitoring",
-            "stars": 1419,
+            "stars": 1422,
             "source_graph_repo_id": 38112972,
             "dependencies": [
                 {
@@ -55922,7 +55970,7 @@
                     "name": "pytest_check"
                 }
             ],
-            "last_checked_revision": "a3a2aa16d359867c14d9c85bfd076e27c9157e7a\n"
+            "last_checked_revision": "875a4948ef7c13f55543117dddf2dfe65b89597b\n"
         },
         {
             "id": 262,
@@ -56070,7 +56118,7 @@
             "id": 263,
             "url": "https://github.com/piccolo-orm/piccolo",
             "description": "A fast, user friendly ORM and query builder which supports asyncio.",
-            "stars": 1286,
+            "stars": 1287,
             "source_graph_repo_id": 41254928,
             "dependencies": [
                 {
@@ -56150,7 +56198,7 @@
                     "name": "targ"
                 }
             ],
-            "last_checked_revision": "c29838a5a0cc942ef357dd87845fec488e8744fa\n"
+            "last_checked_revision": "da92fbe0f40584c5a9bee4d3c9e6c199b247d99a\n"
         },
         {
             "id": 264,
@@ -56286,7 +56334,7 @@
             "id": 265,
             "url": "https://github.com/beir-cellar/beir",
             "description": "A Heterogeneous Benchmark for Information Retrieval. Easy to use, evaluate your models across 15+ diverse IR datasets.",
-            "stars": 1415,
+            "stars": 1420,
             "source_graph_repo_id": 43958145,
             "dependencies": [
                 {
@@ -56901,7 +56949,7 @@
             "id": 271,
             "url": "https://github.com/VOICEVOX/voicevox_engine",
             "description": "\u7121\u6599\u3067\u4f7f\u3048\u308b\u4e2d\u54c1\u8cea\u306a\u30c6\u30ad\u30b9\u30c8\u8aad\u307f\u4e0a\u3052\u30bd\u30d5\u30c8\u30a6\u30a7\u30a2\u3001VOICEVOX\u306e\u97f3\u58f0\u5408\u6210\u30a8\u30f3\u30b8\u30f3",
-            "stars": 1217,
+            "stars": 1220,
             "source_graph_repo_id": 55506082,
             "dependencies": [
                 {
@@ -56973,7 +57021,7 @@
                     "name": "soxr"
                 }
             ],
-            "last_checked_revision": "b1172bd9a9ad5d8f1c89cefe36b164d1998a50cd\n"
+            "last_checked_revision": "718c89e4d68f60061c294acd589d1f4744d841c9\n"
         },
         {
             "id": 272,
@@ -57296,7 +57344,7 @@
                     "name": "ipyreact"
                 }
             ],
-            "last_checked_revision": "78a01ca91c969892f3de9fcfacc8dadeed0bb0ef\n"
+            "last_checked_revision": "434745acdd6d3d4c4c0a3d135bc77ff690a83a9e\n"
         },
         {
             "id": 274,
@@ -57310,13 +57358,13 @@
                     "name": "dapr"
                 }
             ],
-            "last_checked_revision": "e26f66e32c21d1548c6a1c3ddf79a6653e1edbd3\n"
+            "last_checked_revision": "27ec8b7ecbc829ca91990d0eed3471a13805a8cc\n"
         },
         {
             "id": 275,
             "url": "https://github.com/dunossauro/live-de-python",
             "description": "Reposit\u00f3rio das lives de python semanais",
-            "stars": 1119,
+            "stars": 1122,
             "source_graph_repo_id": 41865499,
             "dependencies": [
                 {
@@ -58490,7 +58538,7 @@
             "id": 282,
             "url": "https://github.com/UKPLab/EasyNMT",
             "description": "Easy to use, state-of-the-art Neural Machine Translation for 100+ languages",
-            "stars": 1082,
+            "stars": 1085,
             "source_graph_repo_id": 42925487,
             "dependencies": [
                 {
@@ -59044,9 +59092,13 @@
                 {
                     "id": 5190,
                     "name": "turbine_models"
+                },
+                {
+                    "id": 8383,
+                    "name": "shark_turbine"
                 }
             ],
-            "last_checked_revision": "fd07cae9913285c05fb45805f3e845a900e7c7c0\n"
+            "last_checked_revision": "151195ab743e67b6ca8f52ea2b2756897b5bfc65\n"
         },
         {
             "id": 285,
@@ -59196,7 +59248,7 @@
             "id": 287,
             "url": "https://github.com/GoogleCloudPlatform/vertex-ai-samples",
             "description": "Sample code and notebooks for Vertex AI, the end-to-end machine learning platform on Google Cloud",
-            "stars": 1403,
+            "stars": 1407,
             "source_graph_repo_id": 50342198,
             "dependencies": [
                 {
@@ -59444,7 +59496,7 @@
                     "name": "awq"
                 }
             ],
-            "last_checked_revision": "dd8d7946c4c7bfc7b27735177c1a9bf38f13e8db\n"
+            "last_checked_revision": "fe97c65ea447b5905633b07975900718351b9ecc\n"
         },
         {
             "id": 288,
@@ -60186,7 +60238,7 @@
                     "name": "connectorx"
                 }
             ],
-            "last_checked_revision": "06b00a6e977f6d093e2ad86f94d14366ff463330\n"
+            "last_checked_revision": "082fbea0d1d0e567cbddbcdb5465f4a4876b99d0\n"
         },
         {
             "id": 293,
@@ -60950,7 +61002,7 @@
                     "name": "fastapi_sso"
                 }
             ],
-            "last_checked_revision": "7c68a02eee31f92b7b23341d5e9186242af5f74d\n"
+            "last_checked_revision": "2db5a83f4ed5dd21d99123a0947238f0674270c0\n"
         },
         {
             "id": 299,
@@ -61046,7 +61098,7 @@
             "id": 300,
             "url": "https://github.com/redis/redis-om-python",
             "description": "Object mapping, and more, for Redis and Python",
-            "stars": 1032,
+            "stars": 1033,
             "source_graph_repo_id": 56472472,
             "dependencies": [
                 {
@@ -61688,7 +61740,7 @@
                     "name": "dxf"
                 }
             ],
-            "last_checked_revision": "a99bc283aaa3e45f910ccaa3aa59b5c87103341a\n"
+            "last_checked_revision": "3fb54eb050ca21318acdd124d0d37ad4feec3cbe\n"
         },
         {
             "id": 306,
@@ -62405,7 +62457,7 @@
                     "name": "logfire"
                 }
             ],
-            "last_checked_revision": "259c22105b26b9c8112f4c0217d6ecbc95e02959\n"
+            "last_checked_revision": "81b6a7607ccb701e00a35a5f90dda72ceb75f995\n"
         },
         {
             "id": 315,
@@ -62921,7 +62973,7 @@
             "id": 320,
             "url": "https://github.com/kuwala-io/kuwala",
             "description": "Kuwala is the no-code data platform for BI analysts and engineers enabling you to build powerful analytics workflows. We are set out to bring state-of-the-art data engineering tools you love, such as Airbyte, dbt, or Great Expectations together in one intuitive interface built with React Flow. In addition we provide third-party data into data science models and products with a focus on geospatial data.  Currently, the following data connectors are available worldwide: a) High-resolution demographics data b) Point of Interests from Open Street Map c) Google Popular Times",
-            "stars": 770,
+            "stars": 771,
             "source_graph_repo_id": 43419941,
             "dependencies": [
                 {
@@ -64877,7 +64929,7 @@
             "id": 336,
             "url": "https://github.com/RiotGames/developer-relations",
             "description": "Riot Games Developer Ecosystem Bug Reporting",
-            "stars": 721,
+            "stars": 722,
             "source_graph_repo_id": 40241137,
             "dependencies": [
                 {
@@ -65421,7 +65473,7 @@
                     "name": "dbt_common"
                 }
             ],
-            "last_checked_revision": "b926971dba7c6994ed3f5b94cfe7eba52303d3cf\n"
+            "last_checked_revision": "4571bc4cf4f346477fee9abc41af65e45af03cbd\n"
         },
         {
             "id": 341,
@@ -66229,13 +66281,13 @@
                     "name": "briton_pb2"
                 }
             ],
-            "last_checked_revision": "c46739196f74f9068e154abbb7ed90bb44bc89ca\n"
+            "last_checked_revision": "1d2131ff139949073d48876fe3f41cdd02ad2df4\n"
         },
         {
             "id": 345,
             "url": "https://github.com/Azure/counterfit",
             "description": "a CLI that provides a generic automation layer for assessing the security of ML models",
-            "stars": 766,
+            "stars": 767,
             "source_graph_repo_id": 45344148,
             "dependencies": [
                 {
@@ -66673,7 +66725,7 @@
             "id": 350,
             "url": "https://github.com/Sanjeev-Thiyagarajan/fastapi-course",
             "description": "",
-            "stars": 817,
+            "stars": 819,
             "source_graph_repo_id": 56255099,
             "dependencies": [
                 {
@@ -66711,7 +66763,7 @@
             "id": 351,
             "url": "https://github.com/awslabs/aws-lambda-web-adapter",
             "description": "Run web applications on AWS Lambda",
-            "stars": 1290,
+            "stars": 1291,
             "source_graph_repo_id": 56035754,
             "dependencies": [
                 {
@@ -66939,7 +66991,7 @@
             "id": 355,
             "url": "https://github.com/pgorecki/python-ddd",
             "description": "Python DDD example ",
-            "stars": 845,
+            "stars": 847,
             "source_graph_repo_id": 38915345,
             "dependencies": [
                 {
@@ -67409,7 +67461,7 @@
                     "name": "writerai"
                 }
             ],
-            "last_checked_revision": "96fb5cc4006cc3cf881ff9e16de40ae7b4e9eb91\n"
+            "last_checked_revision": "001c19390aab57339792ecbf6f6f9e94a0217498\n"
         },
         {
             "id": 361,
@@ -67811,7 +67863,7 @@
                     "name": "fontTools"
                 }
             ],
-            "last_checked_revision": "39e6a4901d699c25aea08375af00e6a49c661406\n"
+            "last_checked_revision": "c90dac8c24cf6502eb681b0c17efb9535b08525d\n"
         },
         {
             "id": 366,
@@ -69878,7 +69930,7 @@
                     "name": "pyinstrument"
                 }
             ],
-            "last_checked_revision": "3c89f6971c86aac78bc85bba23ba8686509ca460\n"
+            "last_checked_revision": "f6464327199eabfb5e04a29c78458fa928157499\n"
         },
         {
             "id": 388,
@@ -70149,7 +70201,7 @@
                     "name": "standardwebhooks"
                 }
             ],
-            "last_checked_revision": "1080f33034cd77b0c8bbdf2db1452b9d458338d0\n"
+            "last_checked_revision": "74c28e10e3b028886a82c5ec74ed9c944d8c4a55\n"
         },
         {
             "id": 392,
@@ -71015,7 +71067,7 @@
                     "name": "alipcs_py"
                 }
             ],
-            "last_checked_revision": "0c16eb7d436dedee3e02aa79851cfaba3cc77f92\n"
+            "last_checked_revision": "3e4e9b0cdbae261c651e6b65af3a62977c551547\n"
         },
         {
             "id": 399,
@@ -71635,6 +71687,14 @@
                     "name": "typing_extensions"
                 },
                 {
+                    "id": 10,
+                    "name": "typer"
+                },
+                {
+                    "id": 13,
+                    "name": "pytest"
+                },
+                {
                     "id": 31,
                     "name": "yaml"
                 },
@@ -71671,6 +71731,10 @@
                     "name": "PIL"
                 },
                 {
+                    "id": 96,
+                    "name": "rich"
+                },
+                {
                     "id": 122,
                     "name": "psutil"
                 },
@@ -71683,12 +71747,20 @@
                     "name": "cpuinfo"
                 },
                 {
+                    "id": 538,
+                    "name": "pydantic_settings"
+                },
+                {
                     "id": 573,
                     "name": "inquirer"
                 },
                 {
                     "id": 802,
                     "name": "xmltodict"
+                },
+                {
+                    "id": 936,
+                    "name": "toml"
                 },
                 {
                     "id": 1061,
@@ -71703,6 +71775,10 @@
                     "name": "aredis"
                 },
                 {
+                    "id": 1985,
+                    "name": "litestar"
+                },
+                {
                     "id": 2262,
                     "name": "netmiko"
                 },
@@ -71713,9 +71789,13 @@
                 {
                     "id": 2264,
                     "name": "favicons"
+                },
+                {
+                    "id": 3664,
+                    "name": "pydantic_extra_types"
                 }
             ],
-            "last_checked_revision": "77a44236057acc676c4e15c6443ad084bd5fa26d\n"
+            "last_checked_revision": "ce1b720267a53210c4468c26b4e555f1ee2a62d1\n"
         },
         {
             "id": 405,
@@ -71989,7 +72069,7 @@
                     "name": "shared_plugins"
                 }
             ],
-            "last_checked_revision": "028d4156b5273df30f0c718d40e1f4018ff8fb34\n"
+            "last_checked_revision": "8a4c745f027b1bd54c6be308ea25f6572211f340\n"
         },
         {
             "id": 406,
@@ -72675,13 +72755,13 @@
                     "name": "qiskit"
                 }
             ],
-            "last_checked_revision": "5486a1493cc91646e2e243acce5f0e1510b64420\n"
+            "last_checked_revision": "d855231adaeb4571912cbc1829cd82919021a5a1\n"
         },
         {
             "id": 411,
             "url": "https://github.com/wuranxu/pity",
             "description": "\ud83c\udf89\u4e00\u4e2a\u6301\u7eed\u8fed\u4ee3\u7684\u5f00\u6e90\u63a5\u53e3\u6d4b\u8bd5\u5e73\u53f0\uff0c\u6b22\u8fce\u5927\u5bb6\u591a\u63d0issue\u591a\u7ed9\u53cd\u9988\u3002 \u6c42star\u2b50\uff0c\u6211\u4f1a\u52aa\u529b\u66f4\u65b0\u4e0b\u53bb\u7684\uff01",
-            "stars": 604,
+            "stars": 606,
             "source_graph_repo_id": 43406884,
             "dependencies": [
                 {
@@ -74439,7 +74519,7 @@
                     "name": "remoulade"
                 }
             ],
-            "last_checked_revision": "eb8e45695e88510a611d2cc04f14cdf56036968a\n"
+            "last_checked_revision": "25e429aaf98e0eb43ab907b61940cea9c2b86717\n"
         },
         {
             "id": 423,
@@ -75175,7 +75255,7 @@
                     "name": "linkcheckmd"
                 }
             ],
-            "last_checked_revision": "f469f88e2944ed4da4d12307a648e2d18d301563\n"
+            "last_checked_revision": "f7ef4738dbffe6f259efc100729d79db0abbe7bc\n"
         },
         {
             "id": 429,
@@ -77395,13 +77475,13 @@
                     "name": "_ddup"
                 }
             ],
-            "last_checked_revision": "be9936b5e0205f1f0b3bd3ab0fd28ef7a4763115\n"
+            "last_checked_revision": "0d695e6253bffd77dffe3b352066c84ec29531f6\n"
         },
         {
             "id": 441,
             "url": "https://github.com/supervisely/supervisely",
             "description": "Supervisely SDK for Python - convenient way to automate, customize and extend Supervisely Platform for your computer vision task ",
-            "stars": 441,
+            "stars": 442,
             "source_graph_repo_id": 40202628,
             "dependencies": [
                 {
@@ -78073,7 +78153,7 @@
                     "name": "argdantic"
                 }
             ],
-            "last_checked_revision": "08db1e87b954b426ccda98ae2638a0c9407dce5f\n"
+            "last_checked_revision": "5a34654d0268e6fade8871c16eace8315f3d25a8\n"
         },
         {
             "id": 444,
@@ -80271,7 +80351,7 @@
             "id": 464,
             "url": "https://github.com/sajjadium/ctf-archives",
             "description": " CTF Archives: Collection of CTF Challenges.",
-            "stars": 667,
+            "stars": 669,
             "source_graph_repo_id": 40493004,
             "dependencies": [],
             "last_checked_revision": null
@@ -80280,7 +80360,7 @@
             "id": 465,
             "url": "https://github.com/pawamoy/aria2p",
             "description": "Command-line tool and library to interact with an aria2c daemon process with JSON-RPC.",
-            "stars": 459,
+            "stars": 458,
             "source_graph_repo_id": 39979321,
             "dependencies": [
                 {
@@ -80670,7 +80750,7 @@
             "id": 470,
             "url": "https://github.com/doronz88/pymobiledevice3",
             "description": "Pure python3 implementation for working with iDevices (iPhone, etc...).",
-            "stars": 1076,
+            "stars": 1077,
             "source_graph_repo_id": 43985770,
             "dependencies": [
                 {
@@ -80882,7 +80962,7 @@
                     "name": "pcapng"
                 }
             ],
-            "last_checked_revision": "a5c69c7363420aaa4732aa91e6caf84170a3767b\n"
+            "last_checked_revision": "67d2f86067087bb6de45c2f3278d28a3a3c8aa95\n"
         },
         {
             "id": 471,
@@ -80930,7 +81010,7 @@
             "id": 472,
             "url": "https://github.com/tsukumijima/KonomiTV",
             "description": "KonomiTV: Kept Organized, Notably Optimized, Modern Interface TV media server",
-            "stars": 533,
+            "stars": 534,
             "source_graph_repo_id": 55660725,
             "dependencies": [
                 {
@@ -81632,7 +81712,7 @@
                     "name": "immutabledict"
                 }
             ],
-            "last_checked_revision": "94d838d8cfe1599bc2d706e66080c05108821986\n"
+            "last_checked_revision": "cb2f4aa021af05c90e54c5e41c1c91f9d8bf13b8\n"
         },
         {
             "id": 476,
@@ -83399,6 +83479,10 @@
                     "name": "numpy"
                 },
                 {
+                    "id": 16,
+                    "name": "sklearn"
+                },
+                {
                     "id": 19,
                     "name": "requests"
                 },
@@ -83443,6 +83527,10 @@
                     "name": "celery"
                 },
                 {
+                    "id": 74,
+                    "name": "sentry_sdk"
+                },
+                {
                     "id": 77,
                     "name": "dotenv"
                 },
@@ -83477,6 +83565,10 @@
                 {
                     "id": 127,
                     "name": "tqdm"
+                },
+                {
+                    "id": 140,
+                    "name": "scipy"
                 },
                 {
                     "id": 154,
@@ -83529,6 +83621,10 @@
                 {
                     "id": 421,
                     "name": "dataclasses_json"
+                },
+                {
+                    "id": 430,
+                    "name": "urllib3"
                 },
                 {
                     "id": 479,
@@ -83587,8 +83683,16 @@
                     "name": "cohere"
                 },
                 {
+                    "id": 1045,
+                    "name": "chardet"
+                },
+                {
                     "id": 1061,
                     "name": "jwt"
+                },
+                {
+                    "id": 1073,
+                    "name": "diskcache"
                 },
                 {
                     "id": 1079,
@@ -83717,9 +83821,13 @@
                 {
                     "id": 8150,
                     "name": "stringzilla"
+                },
+                {
+                    "id": 8384,
+                    "name": "tantivy"
                 }
             ],
-            "last_checked_revision": "34477e509dc461ab686d3931a7c33980a4d67809\n"
+            "last_checked_revision": "1eb10beea505c7ce61b2756995a87109f801f949\n"
         },
         {
             "id": 492,
@@ -85067,7 +85175,7 @@
                     "name": "pefile"
                 }
             ],
-            "last_checked_revision": "74a510324ed6b4d95eaaf098309606cd4c5d8683\n"
+            "last_checked_revision": "78551216949d5ad7afc2ab9273cd98b60337ef5b\n"
         },
         {
             "id": 498,
@@ -85247,7 +85355,7 @@
                     "name": "protoc_gen_openapiv2"
                 }
             ],
-            "last_checked_revision": "d04cf668cc5cb4f39a4fbd23e8a3f8f9fbd68b4b\n"
+            "last_checked_revision": "1078e09e46c6223b80a337c2d1c90bd0fe6e29d2\n"
         },
         {
             "id": 500,
@@ -85447,7 +85555,7 @@
                     "name": "magika"
                 }
             ],
-            "last_checked_revision": "8e2ed18f1fe58cd9924a862d9dce9a232e2eb1ac\n"
+            "last_checked_revision": "c4366481f0436382316ab27a141e2e32b6532809\n"
         },
         {
             "id": 502,
@@ -85613,7 +85721,7 @@
                     "name": "dataherald"
                 }
             ],
-            "last_checked_revision": "d1617e3f89fc9a9c403e5ed073100b7667d80fcf\n"
+            "last_checked_revision": "6a4ccd86cda6fecee6066150722061b624593e57\n"
         },
         {
             "id": 503,
@@ -85697,7 +85805,7 @@
                     "name": "gluon_meson_components"
                 }
             ],
-            "last_checked_revision": "b6fe789fe4b66a045439f7c6b6ac7ae9e6ed07d1\n"
+            "last_checked_revision": "f9d36032dbf5f1bb6e894f4752e0fe6fb522dc69\n"
         },
         {
             "id": 505,
@@ -85957,13 +86065,13 @@
                     "name": "tinynn"
                 }
             ],
-            "last_checked_revision": "4c7347d653b00f18a6023c144dd655f78d426e3e\n"
+            "last_checked_revision": "5ef144bf79c0bc255d51f657a5df0de261fe77f6\n"
         },
         {
             "id": 507,
             "url": "https://github.com/Significant-Gravitas/AutoGPT",
             "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-            "stars": 162428,
+            "stars": 162496,
             "source_graph_repo_id": 60616817,
             "dependencies": [
                 {
@@ -86319,7 +86427,7 @@
                     "name": "nextgenautogpt"
                 }
             ],
-            "last_checked_revision": "2c13a2706c966870db64253c3cbc3c3753074260\n"
+            "last_checked_revision": "f107ff8cf04941bac28c96e7b20a27b91e5ed6e1\n"
         },
         {
             "id": 508,
@@ -87218,9 +87326,21 @@
                 {
                     "id": 8210,
                     "name": "eagle"
+                },
+                {
+                    "id": 8385,
+                    "name": "xe_linear"
+                },
+                {
+                    "id": 8386,
+                    "name": "xe_batch"
+                },
+                {
+                    "id": 8387,
+                    "name": "xe_addons"
                 }
             ],
-            "last_checked_revision": "c9168b85b72ca3248d965619e5b800402691264c\n"
+            "last_checked_revision": "751e1a4e2989f0251ba19507caa8e71f5abed0ae\n"
         },
         {
             "id": 511,
@@ -88260,7 +88380,7 @@
                     "name": "trackingserver_extensions"
                 }
             ],
-            "last_checked_revision": "f70af850cb1824f4acb199be1952c4341c0a37c1\n"
+            "last_checked_revision": "770050751840318aa2ac923c0f3137c4412dfa2f\n"
         },
         {
             "id": 517,
@@ -88650,7 +88770,7 @@
                     "name": "hdbscan"
                 }
             ],
-            "last_checked_revision": "7c11a0d6a84b0f903a947f6a0e5a2730fb528c87\n"
+            "last_checked_revision": "bd3b18016d573959a05d7af3f6d6f2f32ebdb728\n"
         },
         {
             "id": 518,
@@ -90570,7 +90690,7 @@
                     "name": "vllm_flash_attn"
                 }
             ],
-            "last_checked_revision": "890aa93d275a2b75313629614ab9ed278a13f6d7\n"
+            "last_checked_revision": "616e600e0b092050213e79fd2a10baabb30dcf6d\n"
         },
         {
             "id": 530,
@@ -90596,7 +90716,7 @@
                     "name": "drain3"
                 }
             ],
-            "last_checked_revision": "b192366f55d01bb1b41fecee77675a329b44bb51\n"
+            "last_checked_revision": "ded8a77633059d57a07afa0f6bdd3f3233dd257e\n"
         },
         {
             "id": 531,
@@ -90642,7 +90762,7 @@
                     "name": "msgpackrpc"
                 }
             ],
-            "last_checked_revision": "48b713e04aab50a43800e2aa90c0f0c269853881\n"
+            "last_checked_revision": "8cb15108204b05ffc498fc464e1a197aab9d06c8\n"
         },
         {
             "id": 532,
@@ -91323,13 +91443,13 @@
                     "name": "d20"
                 }
             ],
-            "last_checked_revision": "2678bb81c521ddc9f808b56ea6b7a1bd19d82c65\n"
+            "last_checked_revision": "e4d4d220e2ed7ffee9accea227ace0056b85ec34\n"
         },
         {
             "id": 537,
             "url": "https://github.com/pinecone-io/examples",
             "description": "Jupyter Notebooks to help you get hands-on with Pinecone vector databases",
-            "stars": 2496,
+            "stars": 2495,
             "source_graph_repo_id": 54629859,
             "dependencies": [
                 {
@@ -91792,7 +91912,7 @@
                     "name": "logfire"
                 }
             ],
-            "last_checked_revision": "d71bb96047a92a53b0d432b0edeabf750ab7b972\n"
+            "last_checked_revision": "3558f06de26b1f1b369fe8a7ad2b9b831df86a9e\n"
         },
         {
             "id": 540,
@@ -91930,7 +92050,7 @@
                     "name": "tensorrt_llm"
                 }
             ],
-            "last_checked_revision": "9251fb5829cf0e70ce058a9d293a41e2013325d3\n"
+            "last_checked_revision": "0bf97ce1acb9b84ade4ce5d0becc511936354da7\n"
         },
         {
             "id": 541,
@@ -92292,7 +92412,7 @@
             "id": 543,
             "url": "https://github.com/rapid7/metasploit-framework",
             "description": "Metasploit Framework",
-            "stars": 32995,
+            "stars": 33008,
             "source_graph_repo_id": 69744,
             "dependencies": [
                 {
@@ -92574,7 +92694,7 @@
                     "name": "aifs"
                 }
             ],
-            "last_checked_revision": "08aa004bb833a69515c695af000aa89291db057b\n"
+            "last_checked_revision": "080306db442952744550e78ff7fcb9e3bf4125cd\n"
         },
         {
             "id": 545,
@@ -93489,7 +93609,7 @@
             "id": 552,
             "url": "https://github.com/joernio/joern",
             "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
-            "stars": 1822,
+            "stars": 1824,
             "source_graph_repo_id": 39978736,
             "dependencies": [],
             "last_checked_revision": null
@@ -93498,7 +93618,7 @@
             "id": 553,
             "url": "https://github.com/OneUptime/oneuptime",
             "description": "OneUptime is the complete open-source observability platform.",
-            "stars": 4403,
+            "stars": 4412,
             "source_graph_repo_id": 57981345,
             "dependencies": [
                 {
@@ -93518,7 +93638,7 @@
                     "name": "pydantic"
                 }
             ],
-            "last_checked_revision": "d5bb29f9b4be27fede56c3f29aaa458d27cc1072\n"
+            "last_checked_revision": "28917b3fcbf7b859cfe1063ffa979bd2efd42763\n"
         },
         {
             "id": 554,
@@ -96089,7 +96209,7 @@
                     "name": "stamina"
                 }
             ],
-            "last_checked_revision": "0a454a3f1c0e27e55dfaec8e54fc0fb4844b2b83\n"
+            "last_checked_revision": "7258073f8bef7fc29c5d460cbd558c2685992bcd\n"
         },
         {
             "id": 572,
@@ -96527,7 +96647,7 @@
                     "name": "widgets"
                 }
             ],
-            "last_checked_revision": "39c93970bf641dd45b5c9456e566a3af9adb4ac6\n"
+            "last_checked_revision": "31dc911ca0b5a0f3d9c80f5fea33c204065eacea\n"
         },
         {
             "id": 573,
@@ -97407,7 +97527,7 @@
                     "name": "habana_quantization_toolkit"
                 }
             ],
-            "last_checked_revision": "5e5e17c272857a078540dbdbdf834e65b0d92a0e\n"
+            "last_checked_revision": "5ba5fa8048b63bec8a3be8a7122a3db8344ad065\n"
         },
         {
             "id": 575,
@@ -97875,7 +97995,7 @@
                     "name": "_app"
                 }
             ],
-            "last_checked_revision": "21c5e5048c6dfcd94bca310491eac440b9d81973\n"
+            "last_checked_revision": "2aa14187ebfa50903472fffe0542306af9da86cc\n"
         },
         {
             "id": 579,
@@ -98085,7 +98205,7 @@
                     "name": "folder_paths"
                 }
             ],
-            "last_checked_revision": "817f2919e411b4e989e79d6ca7f9a7ed46332ccc\n"
+            "last_checked_revision": "006a826f015ae40627fdc2cb8aaff9aef46639e8\n"
         },
         {
             "id": 582,
@@ -98493,7 +98613,7 @@
             "id": 587,
             "url": "https://github.com/bitcart/bitcart",
             "description": "https://bitcart.ai",
-            "stars": 489,
+            "stars": 490,
             "source_graph_repo_id": 38942400,
             "dependencies": [
                 {
@@ -99099,7 +99219,7 @@
                     "name": "nodes"
                 }
             ],
-            "last_checked_revision": "5bc8f928fb4df8bc1889ce2adf1bc63399f73c8f\n"
+            "last_checked_revision": "5b15bd1ef49e60428ecbdc65df38bd7b5b9168e6\n"
         },
         {
             "id": 589,
@@ -99389,7 +99509,7 @@
                     "name": "sentence_transformer"
                 }
             ],
-            "last_checked_revision": "60804ab5bebed8951151838fa72e90c1472544bf\n"
+            "last_checked_revision": "7e69f541ea5d26c855ff6ef003b6902ddfc20afd\n"
         },
         {
             "id": 590,
@@ -100075,6 +100195,10 @@
                     "name": "torch"
                 },
                 {
+                    "id": 18,
+                    "name": "setuptools"
+                },
+                {
                     "id": 34,
                     "name": "uvicorn"
                 },
@@ -100103,6 +100227,14 @@
                     "name": "pytorch_lightning"
                 },
                 {
+                    "id": 111,
+                    "name": "einops"
+                },
+                {
+                    "id": 115,
+                    "name": "packaging"
+                },
+                {
                     "id": 122,
                     "name": "psutil"
                 },
@@ -100115,12 +100247,24 @@
                     "name": "safetensors"
                 },
                 {
+                    "id": 151,
+                    "name": "bitsandbytes"
+                },
+                {
+                    "id": 157,
+                    "name": "triton"
+                },
+                {
                     "id": 182,
                     "name": "wandb"
                 },
                 {
                     "id": 184,
                     "name": "utils"
+                },
+                {
+                    "id": 188,
+                    "name": "flash_attn"
                 },
                 {
                     "id": 199,
@@ -100197,9 +100341,21 @@
                 {
                     "id": 5599,
                     "name": "web_rwkv_py"
+                },
+                {
+                    "id": 5711,
+                    "name": "mamba_ssm"
+                },
+                {
+                    "id": 8388,
+                    "name": "fla"
+                },
+                {
+                    "id": 8389,
+                    "name": "causal_conv1d"
                 }
             ],
-            "last_checked_revision": "ef4b82a91da056eb1f3576207a887443a8bb4f03\n"
+            "last_checked_revision": "f88cd90ef306621dfab324254f50b5a0c18a2109\n"
         },
         {
             "id": 599,
@@ -100341,7 +100497,7 @@
                     "name": "langchain_text_splitters"
                 }
             ],
-            "last_checked_revision": "b85eb8d662ed3a3af5980f83ff4b42cc57184fc5\n"
+            "last_checked_revision": "9432c0b92d06bfc086dfbd37e0850b4bb2c5a87e\n"
         },
         {
             "id": 600,
@@ -101121,7 +101277,7 @@
                     "name": "nb_time"
                 }
             ],
-            "last_checked_revision": "9108fea63485245b5261e06e51005166e99d9e13\n"
+            "last_checked_revision": "f743f7526b388c5e939b28c94073d564eb866129\n"
         },
         {
             "id": 604,
@@ -101939,7 +102095,7 @@
             "id": 606,
             "url": "https://github.com/skypilot-org/skypilot",
             "description": "SkyPilot: Run LLMs, AI, and Batch jobs on any cloud. Get maximum savings, highest GPU availability, and managed execution\u2014all with a simple interface.",
-            "stars": 5768,
+            "stars": 5772,
             "source_graph_repo_id": 58631608,
             "dependencies": [
                 {
@@ -102235,7 +102391,7 @@
                     "name": "cudo_compute"
                 }
             ],
-            "last_checked_revision": "e006a791162071ccda9661a0cfc7250d87fb1e12\n"
+            "last_checked_revision": "eedeed468626be1e831589543f90632477adfc41\n"
         },
         {
             "id": 607,
@@ -102463,7 +102619,7 @@
                     "name": "yara"
                 }
             ],
-            "last_checked_revision": "ba3a149ec190a789e00df813b275d977f3808b56\n"
+            "last_checked_revision": "e42c5d1898cf1f92cccaf9f72d72124d2a8abc4d\n"
         },
         {
             "id": 609,
@@ -102865,7 +103021,7 @@
                     "name": "autogenstudio"
                 }
             ],
-            "last_checked_revision": "d461100bfaa9867436a48af453423d397ea3304d\n"
+            "last_checked_revision": "7f635b4309eb2feb0a07a8cf32589c687af27b2e\n"
         },
         {
             "id": 612,
@@ -103323,7 +103479,7 @@
                     "name": "beartype"
                 }
             ],
-            "last_checked_revision": "1847d2f06eeee832564df978b46fd63806a91d6a\n"
+            "last_checked_revision": "f55524d7886646e03312f9cac13251ae3ff45154\n"
         },
         {
             "id": 615,
@@ -103430,7 +103586,7 @@
                     "name": "onediff"
                 }
             ],
-            "last_checked_revision": "65694f3c39e8511062e1a91ff6e9a9be5d255404\n"
+            "last_checked_revision": "6b244474ad9b6d6c3dd982f4805dcc87c4df6383\n"
         },
         {
             "id": 617,
@@ -106356,7 +106512,7 @@
                     "name": "libsql_client"
                 }
             ],
-            "last_checked_revision": "97c4f07af723e370039e384d240d5517f60f8062\n"
+            "last_checked_revision": "7c921b099291f06c2da2d535e1ac30f5634dd8da\n"
         },
         {
             "id": 624,
@@ -106376,7 +106532,7 @@
             "id": 625,
             "url": "https://github.com/plasmicapp/plasmic",
             "description": "Visual builder for React. Build apps, websites, and content. Integrate with your codebase.",
-            "stars": 4255,
+            "stars": 4268,
             "source_graph_repo_id": 43064273,
             "dependencies": [
                 {
@@ -106420,7 +106576,7 @@
                     "name": "pybackend"
                 }
             ],
-            "last_checked_revision": "fb2586ca290a9e6e8034f220bc40ef23bb414658\n"
+            "last_checked_revision": "1b929f0efa061c3c761606a32ce9b71b83332efa\n"
         },
         {
             "id": 626,
@@ -106740,7 +106896,7 @@
                     "name": "gridfs"
                 }
             ],
-            "last_checked_revision": "c8c477ae5e115237164986e8aab2b7bba1aa2abd\n"
+            "last_checked_revision": "0627115bdda712c5e4384506701eba530d3dba5a\n"
         },
         {
             "id": 628,
@@ -107152,6 +107308,10 @@
                     "name": "flask_caching"
                 },
                 {
+                    "id": 1740,
+                    "name": "twilio"
+                },
+                {
                     "id": 1950,
                     "name": "_pickle"
                 },
@@ -107236,7 +107396,7 @@
                     "name": "_testcapi"
                 }
             ],
-            "last_checked_revision": "dca683b8a554cdd75bb3b49e1f375e11be32f8c7\n"
+            "last_checked_revision": "95ac72318a8a465327778be07830e2fc628c1d42\n"
         },
         {
             "id": 630,
@@ -108232,7 +108392,7 @@
                     "name": "pycolmap"
                 }
             ],
-            "last_checked_revision": "88c60f114a30154cc8dafc367e2f4d6998678d22\n"
+            "last_checked_revision": "17da5e22642b1e63ba10ad00a25829444e79e44c\n"
         },
         {
             "id": 632,
@@ -108786,6 +108946,10 @@
                     "name": "triton"
                 },
                 {
+                    "id": 158,
+                    "name": "diffusers"
+                },
+                {
                     "id": 160,
                     "name": "pulp"
                 },
@@ -108838,6 +109002,10 @@
                     "name": "sentencepiece"
                 },
                 {
+                    "id": 521,
+                    "name": "jsonlines"
+                },
+                {
                     "id": 524,
                     "name": "tensorrt"
                 },
@@ -108888,6 +109056,10 @@
                 {
                     "id": 1168,
                     "name": "executor"
+                },
+                {
+                    "id": 1297,
+                    "name": "decord"
                 },
                 {
                     "id": 1377,
@@ -109006,7 +109178,7 @@
                     "name": "modelopt"
                 }
             ],
-            "last_checked_revision": "bf0a5afc92f4b2b3191e9e55073953c1f600cf2d\n"
+            "last_checked_revision": "f430a4b447ef4cba22698902d43eae0debf08594\n"
         },
         {
             "id": 637,
@@ -109176,13 +109348,13 @@
                     "name": "graphitesend"
                 }
             ],
-            "last_checked_revision": "273a405a1053523f80fb3dba35143781b5f7ff1b\n"
+            "last_checked_revision": "5a78e72419f7b0a3be6671fa90388694c83e8d20\n"
         },
         {
             "id": 638,
             "url": "https://github.com/freemocap/freemocap",
             "description": "Free Motion Capture for Everyone \ud83d\udc80\u2728",
-            "stars": 3153,
+            "stars": 3157,
             "source_graph_repo_id": 52972466,
             "dependencies": [
                 {
@@ -109640,7 +109812,7 @@
                     "name": "s3_sqs_lambda_bedrock_s3_cdk_python"
                 }
             ],
-            "last_checked_revision": "16827578bd40fb3c4e6d6291cbcb23eb429e417d\n"
+            "last_checked_revision": "f193fabd1801db4a106422e05c2a41cc36e0f709\n"
         },
         {
             "id": 640,
@@ -109910,7 +110082,7 @@
                     "name": "ctranslate2"
                 }
             ],
-            "last_checked_revision": "877b7687c58193cd7bddad04119761d533afa1d5\n"
+            "last_checked_revision": "a0d0e077e624656fbbad44afdbe67c475f5293a7\n"
         },
         {
             "id": 643,
@@ -110060,7 +110232,7 @@
                     "name": "guidance"
                 }
             ],
-            "last_checked_revision": "864b5da13c53f0381ea786b804f1961bac8f4a49\n"
+            "last_checked_revision": "1a65c748c67c47314ad2b7be0a9166f4f5f3040b\n"
         },
         {
             "id": 644,
@@ -110482,7 +110654,7 @@
                     "name": "fuzzysearch"
                 }
             ],
-            "last_checked_revision": "06d3b3f993213eb93926424f19d0b00cb5c437ea\n"
+            "last_checked_revision": "c35e17b82f2037227f69c5cfdfe9b8c5463de7a7\n"
         },
         {
             "id": 647,
@@ -110856,7 +111028,7 @@
                     "name": "snowballstemmer"
                 }
             ],
-            "last_checked_revision": "cc60ebed4f2b5fbd1c49403697b654fa286c1778\n"
+            "last_checked_revision": "108a62c495bb48f034a08f0522f26fe163b22831\n"
         },
         {
             "id": 650,
@@ -111336,7 +111508,7 @@
                     "name": "eetq"
                 }
             ],
-            "last_checked_revision": "6878b1c53e671a49a901af387a159e0e98611baf\n"
+            "last_checked_revision": "f3c141bd48d056d759cc3061ab21eb80154a464e\n"
         },
         {
             "id": 654,
@@ -112528,7 +112700,7 @@
                     "name": "neuronx_distributed"
                 }
             ],
-            "last_checked_revision": "5a2d1dfb39c89f3fd961beb350d6f1df07c2b31c\n"
+            "last_checked_revision": "1574f8c363d5d68311436bd24af358651b116698\n"
         },
         {
             "id": 666,
@@ -112924,7 +113096,7 @@
                     "name": "lazydocs"
                 }
             ],
-            "last_checked_revision": "a53acee9afb75c2f355ca45411408deb2a6c32ff\n"
+            "last_checked_revision": "71bf9bbfc37233d2fe1ab5d12938c0f8040b6f67\n"
         },
         {
             "id": 668,
@@ -113150,7 +113322,7 @@
             "id": 670,
             "url": "https://github.com/SkafteNicki/dtu_mlops",
             "description": "Exercises and supplementary material for the machine learning operations course at DTU.",
-            "stars": 535,
+            "stars": 537,
             "source_graph_repo_id": 49148252,
             "dependencies": [
                 {
@@ -113388,7 +113560,7 @@
                     "name": "langchain_openai"
                 }
             ],
-            "last_checked_revision": "f838a8512c251e6a9fc47ffe988f04f0c387a8b9\n"
+            "last_checked_revision": "918f3bdd361ff10d7f0e525b1b845bac06e894a8\n"
         },
         {
             "id": 672,
@@ -113996,7 +114168,7 @@
             "id": 679,
             "url": "https://github.com/subzeroid/instagrapi-rest",
             "description": "RESTful API Wrapper for Instagram Private API",
-            "stars": 439,
+            "stars": 438,
             "source_graph_repo_id": 46867090,
             "dependencies": [
                 {
@@ -114064,7 +114236,7 @@
             "id": 681,
             "url": "https://github.com/gaganpreet/fastapi-starter",
             "description": "A FastAPI based low code starter/boilerplate: SQLAlchemy 2.0 (async), Postgres, React-Admin, pytest and cypress",
-            "stars": 432,
+            "stars": 433,
             "source_graph_repo_id": 56242786,
             "dependencies": [
                 {
@@ -114828,7 +115000,7 @@
                     "name": "scheduler"
                 }
             ],
-            "last_checked_revision": "91f33ae9b22a4fb7edba4bc6899e97cbe5e586ff\n"
+            "last_checked_revision": "8c164ac55f7fb0572ab025debc3bd86fa3b47374\n"
         },
         {
             "id": 690,
@@ -115212,7 +115384,7 @@
                     "name": "pybyonoy_device_library"
                 }
             ],
-            "last_checked_revision": "15343db4d02417b86eb85f62b867cba5421c24b3\n"
+            "last_checked_revision": "dc7d652b63fe529167c2d7c11bc2226db3b4f926\n"
         },
         {
             "id": 692,
@@ -116426,7 +116598,7 @@
             "id": 704,
             "url": "https://github.com/Intility/fastapi-azure-auth",
             "description": "Easy and secure implementation of Azure Entra ID (previously AD) for your FastAPI APIs \ud83d\udd12 B2C, single- and multi-tenant support.",
-            "stars": 397,
+            "stars": 398,
             "source_graph_repo_id": 55614269,
             "dependencies": [
                 {
@@ -117158,7 +117330,7 @@
                     "name": "agent_rearrange"
                 }
             ],
-            "last_checked_revision": "36492c1e0feac7e784f495f3c005d1c2f4e1f2af\n"
+            "last_checked_revision": "7a35e329f222e8c7b4d64d293abbafa8f9dbac4d\n"
         },
         {
             "id": 711,
@@ -117624,7 +117796,7 @@
                     "name": "dask_expr"
                 }
             ],
-            "last_checked_revision": "f34120bfd2695b736b86e072d7fff6bcce2ad47a\n"
+            "last_checked_revision": "d3eabe922d06abba1d0a2d09b49158b385ef39fb\n"
         },
         {
             "id": 714,
@@ -117722,7 +117894,7 @@
             "id": 716,
             "url": "https://github.com/RekhuGopal/PythonHacks",
             "description": "This repo contains some solved python hacker codes ",
-            "stars": 381,
+            "stars": 382,
             "source_graph_repo_id": 56929137,
             "dependencies": [
                 {
@@ -118048,7 +118220,7 @@
                     "name": "fastapi_csrf_protect"
                 }
             ],
-            "last_checked_revision": "4c1052dca8d322c6793456451449fb1dc145e6b9\n"
+            "last_checked_revision": "1ea19e5119ef969311ead2927757401cdfd5f3f9\n"
         },
         {
             "id": 718,
@@ -118660,7 +118832,7 @@
                     "name": "word2number"
                 }
             ],
-            "last_checked_revision": "3e90265ca856c70cc383af4693530f5f0e4e721b\n"
+            "last_checked_revision": "28e99fc8ab5818672ce18b76a8eb3211c6083fb7\n"
         },
         {
             "id": 724,
@@ -119178,7 +119350,7 @@
                     "name": "generated"
                 }
             ],
-            "last_checked_revision": "cec3f990448e8626e3a34e82d959352af5149237\n"
+            "last_checked_revision": "80b2bbdc0c0c0cfca531cdad624b5a58d7860869\n"
         },
         {
             "id": 733,
@@ -119744,7 +119916,7 @@
                     "name": "vyos"
                 }
             ],
-            "last_checked_revision": "48e5266e2bca8d1d7a2ee4bacbe0e6628de3fa66\n"
+            "last_checked_revision": "7ad2235761aa2c6e7ec7876955eba246aa83c047\n"
         },
         {
             "id": 736,
@@ -121228,7 +121400,7 @@
                     "name": "azurefunctions"
                 }
             ],
-            "last_checked_revision": "cd13c6aa1db0aba958f4aedded80254d69040899\n"
+            "last_checked_revision": "b0bacf0ad14eae6ab4300616079b1e9b7d014f7b\n"
         },
         {
             "id": 750,
@@ -122044,7 +122216,7 @@
                     "name": "ordered_set"
                 }
             ],
-            "last_checked_revision": "65a5fa433ab32f65b30a683c6570463e962e8ffb\n"
+            "last_checked_revision": "e5b8ad8f6cabc5b5e9482200dfd59ae04b0ee8e0\n"
         },
         {
             "id": 758,
@@ -122700,7 +122872,7 @@
                     "name": "fast_zero"
                 }
             ],
-            "last_checked_revision": "8b4ea0f2024bd820f28ab2ca39252dceaf9b8fe4\n"
+            "last_checked_revision": "1b20d94ed29bda43d5d53de4ceda0672d55b8a4d\n"
         },
         {
             "id": 768,
@@ -122850,7 +123022,7 @@
             "id": 770,
             "url": "https://github.com/earthobservations/wetterdienst",
             "description": "Open weather data for humans.",
-            "stars": 333,
+            "stars": 334,
             "source_graph_repo_id": 42402232,
             "dependencies": [
                 {
@@ -123136,7 +123308,7 @@
             "id": 771,
             "url": "https://github.com/canonical/maas",
             "description": "Official MAAS repository mirror (may be out of date). Development happens in Launchpad (https://git.launchpad.net/maas/).",
-            "stars": 327,
+            "stars": 328,
             "source_graph_repo_id": 1392451,
             "dependencies": [
                 {
@@ -123460,7 +123632,7 @@
                     "name": "maastemporalworker"
                 }
             ],
-            "last_checked_revision": "d04eeb19e07c0811ff13402b3c8400c1c4c0deb1\n"
+            "last_checked_revision": "68802ac8ba80d2ada2fe39b56525b2ed9a4cef8c\n"
         },
         {
             "id": 772,
@@ -123652,7 +123824,7 @@
                     "name": "redfs"
                 }
             ],
-            "last_checked_revision": "7927a33d582d29b3999ad08e16f3df663982614c\n"
+            "last_checked_revision": "0c0679fd6e5cd54e14d25f2a1e0f56d3d9660f7f\n"
         },
         {
             "id": 776,
@@ -123730,7 +123902,7 @@
             "id": 778,
             "url": "https://github.com/decile-team/cords",
             "description": "Reduce end to end training time from days to hours (or hours to minutes), and energy requirements/costs by an order of magnitude using coresets and data selection.",
-            "stars": 309,
+            "stars": 310,
             "source_graph_repo_id": 42877572,
             "dependencies": [
                 {
@@ -124198,7 +124370,7 @@
                     "name": "astpretty"
                 }
             ],
-            "last_checked_revision": "1c1d8dee26922b9cbf42127dfea9841af9662352\n"
+            "last_checked_revision": "e1d340b7d5bbcf5ec97230be416ba02c8a453b39\n"
         },
         {
             "id": 785,
@@ -125282,7 +125454,7 @@
                     "name": "prometheus_client"
                 }
             ],
-            "last_checked_revision": "c44e3d54dfc31dbe7facd333d5e05c5e28e77f9a\n"
+            "last_checked_revision": "12d33ca2d2fd9f1f495da8c77161b767186749a3\n"
         },
         {
             "id": 801,
@@ -125468,7 +125640,7 @@
                     "name": "pygeofilter"
                 }
             ],
-            "last_checked_revision": "0a6208a6e306461fca3f66c1653a41ffda54dfb6\n"
+            "last_checked_revision": "06c4678d1cf18bb16c7d61b21c0255542acf6f33\n"
         },
         {
             "id": 802,
@@ -125798,13 +125970,13 @@
                     "name": "processors"
                 }
             ],
-            "last_checked_revision": "0bc1e0ac9179404d51778c454db82b6faebef365\n"
+            "last_checked_revision": "ddaee2c073c9dc40da4c285bda4bc51816c8195a\n"
         },
         {
             "id": 805,
             "url": "https://github.com/PacktPublishing/Mastering-Transformers",
             "description": "Mastering Transformers, published by Packt",
-            "stars": 294,
+            "stars": 295,
             "source_graph_repo_id": 55644174,
             "dependencies": [
                 {
@@ -126354,7 +126526,7 @@
             "id": 814,
             "url": "https://github.com/wanZzz6/Modules-Learn",
             "description": "\u5b66\u4e60\u7b14\u8bb0 - \u7801\u4e91\uff1ahttps://gitee.com/wanzheng_96/Modules-Learn\uff09",
-            "stars": 373,
+            "stars": 374,
             "source_graph_repo_id": 40569573,
             "dependencies": [
                 {
@@ -127146,7 +127318,7 @@
             "id": 827,
             "url": "https://github.com/yangboz/LotteryPrediction",
             "description": ":full_moon_with_face: Lottery prediction besides of following \"law of proability\",\"Probability: Independent Events\", there are still \"Saying \"a Tail is due\", or \"just one more go, my luck is due to change\" is called The Gambler's Fallacy\" existed.",
-            "stars": 263,
+            "stars": 264,
             "source_graph_repo_id": 40741078,
             "dependencies": [
                 {
@@ -127400,7 +127572,7 @@
                     "name": "thread_pool"
                 }
             ],
-            "last_checked_revision": "36c1d1573367bd7a8addce030f558c1b727601fc\n"
+            "last_checked_revision": "994bdab9838324d91103ca1b07dee907e9b8da75\n"
         },
         {
             "id": 829,
@@ -127653,7 +127825,7 @@
                     "name": "instances"
                 }
             ],
-            "last_checked_revision": "a7d845f224b50ad1fc08ef0a438df4cebbed272b\n"
+            "last_checked_revision": "bd9cc8f88a9df21ad47e1e28ae53bbdf3ded8a43\n"
         },
         {
             "id": 834,
@@ -130803,7 +130975,7 @@
             "id": 864,
             "url": "https://github.com/pietrobassi/bunnybook",
             "description": "A tiny social network (for bunnies), built with FastAPI and React+RxJs",
-            "stars": 261,
+            "stars": 262,
             "source_graph_repo_id": 55683295,
             "dependencies": [
                 {
@@ -133227,7 +133399,7 @@
                     "name": "Lora"
                 }
             ],
-            "last_checked_revision": "2b9986c5c2498f4de938e17c90617b0d38e2023b\n"
+            "last_checked_revision": "c88e83d403e1cae478df870fa2dd277d2028dc34\n"
         },
         {
             "id": 889,
@@ -134525,7 +134697,7 @@
             "id": 897,
             "url": "https://github.com/netdevopsbr/netbox-proxbox",
             "description": "Netbox Plugin for integration between Proxmox and Netbox",
-            "stars": 299,
+            "stars": 300,
             "source_graph_repo_id": 47946827,
             "dependencies": [
                 {
@@ -135579,7 +135751,7 @@
                     "name": "aiofiles"
                 }
             ],
-            "last_checked_revision": "ffcbff529d1844506e08ad5cabc625b91391c630\n"
+            "last_checked_revision": "bcb02f3b2b0d5bafbc2b74dd378f6ad0ef4ac1f6\n"
         },
         {
             "id": 907,
@@ -135817,7 +135989,7 @@
                     "name": "ldm_patched"
                 }
             ],
-            "last_checked_revision": "d59fdc4e679f6ce1caba08931a77839a97551594\n"
+            "last_checked_revision": "4d4c8633b964abb1f1845d5ed98b0d53c7edfe10\n"
         },
         {
             "id": 910,
@@ -136183,7 +136355,7 @@
             "id": 912,
             "url": "https://github.com/asahi417/lm-question-generation",
             "description": "Multilingual/multidomain question generation datasets, models, and python library for question generation. ",
-            "stars": 265,
+            "stars": 266,
             "source_graph_repo_id": 56011827,
             "dependencies": [
                 {
@@ -136759,7 +136931,7 @@
                     "name": "smart_config"
                 }
             ],
-            "last_checked_revision": "a10c5bdf8f3f9307ef634379c0a838092e69dd2b\n"
+            "last_checked_revision": "af0d729fa4f24d0c298c5b333301d323309028af\n"
         },
         {
             "id": 915,
@@ -138369,7 +138541,7 @@
                     "name": "trieve"
                 }
             ],
-            "last_checked_revision": "0f0c5813b992a6e870f0e210a3ee4bcb1524d517\n"
+            "last_checked_revision": "ab207b9edeff7ed62f663a50cbf688498572392a\n"
         },
         {
             "id": 928,
@@ -138822,7 +138994,7 @@
                     "name": "taggit"
                 }
             ],
-            "last_checked_revision": "2cb46220a34111a7337f01878a87b825d2a7b460\n"
+            "last_checked_revision": "4b84c539861b51a1a8f65b60b25d8ea07e19c676\n"
         },
         {
             "id": 937,
@@ -139396,7 +139568,7 @@
                     "name": "structlog"
                 }
             ],
-            "last_checked_revision": "b70a3faa3fc88669ef1ea7417acf5592d30fb9da\n"
+            "last_checked_revision": "6ee769eda00b601f8efb2e91f8a61ce89b3380c5\n"
         },
         {
             "id": 944,
@@ -139802,7 +139974,7 @@
             "id": 951,
             "url": "https://github.com/PacktPublishing/Building-Python-Microservices-with-FastAPI",
             "description": "Building Python Microservices with FastAPI, published by Packt",
-            "stars": 260,
+            "stars": 262,
             "source_graph_repo_id": 58072046,
             "dependencies": [
                 {
@@ -140120,7 +140292,7 @@
             "id": 952,
             "url": "https://github.com/testdrivenio/fastapi-vue",
             "description": "Single Page App with FastAPI and Vue.js",
-            "stars": 240,
+            "stars": 241,
             "source_graph_repo_id": 55593479,
             "dependencies": [
                 {
@@ -140852,7 +141024,7 @@
                     "name": "modules"
                 }
             ],
-            "last_checked_revision": "67ef64fa94f5a87b4c100b6d9a040ba999dd40fc\n"
+            "last_checked_revision": "c8bd9de5c297aafde608a0961fd9210ce9531dfb\n"
         },
         {
             "id": 965,
@@ -141270,7 +141442,7 @@
             "id": 969,
             "url": "https://github.com/ClericPy/ichrome",
             "description": "Chrome controller for Humans, based on Chrome Devtools Protocol(CDP) and python3.7+.",
-            "stars": 209,
+            "stars": 210,
             "source_graph_repo_id": 40280867,
             "dependencies": [
                 {
@@ -141748,7 +141920,7 @@
                     "name": "synchronicity"
                 }
             ],
-            "last_checked_revision": "b61aed4330feada82bee7e2b27190b2c07925fe1\n"
+            "last_checked_revision": "1775fe7bbb866e57f3a6e6a29307b8337e202a68\n"
         },
         {
             "id": 973,
@@ -142304,7 +142476,7 @@
             "id": 978,
             "url": "https://github.com/rhoboro/async-fastapi-sqlalchemy",
             "description": "",
-            "stars": 220,
+            "stars": 221,
             "source_graph_repo_id": 54958080,
             "dependencies": [
                 {
@@ -142760,7 +142932,7 @@
             "id": 984,
             "url": "https://github.com/ArjanCodes/examples",
             "description": "All the code examples I use in my videos",
-            "stars": 303,
+            "stars": 306,
             "source_graph_repo_id": 60901469,
             "dependencies": [
                 {
@@ -143712,7 +143884,7 @@
                     "name": "db_config"
                 }
             ],
-            "last_checked_revision": "990af889094902a09b777d04768e9cb4f5097586\n"
+            "last_checked_revision": "2f4040292e4411409d35d53c0b31c0a77c789524\n"
         },
         {
             "id": 993,
@@ -144711,7 +144883,7 @@
             "id": 1004,
             "url": "https://github.com/tomasvotava/fastapi-sso",
             "description": "FastAPI plugin to enable SSO to most common providers (such as Facebook login, Google login and login via Microsoft Office 365 Account)",
-            "stars": 249,
+            "stars": 250,
             "source_graph_repo_id": 45793883,
             "dependencies": [
                 {
@@ -147855,7 +148027,7 @@
             "id": 1034,
             "url": "https://github.com/cxapython/mybackup-IT",
             "description": "\u6280\u672f\u6587\u7ae0\u5907\u4efd\uff0c\u5b89\u5353\uff0cjs\uff0c\u6c47\u7f16\u4ee5\u53ca\u5bf9\u5e94\u7684\u9006\u5411",
-            "stars": 240,
+            "stars": 241,
             "source_graph_repo_id": 56103884,
             "dependencies": [],
             "last_checked_revision": null
@@ -148210,7 +148382,7 @@
                     "name": "wordsegment"
                 }
             ],
-            "last_checked_revision": "151184598ae4aa7d8153a6e76d3dbe6d8e7624ca\n"
+            "last_checked_revision": "54cdf84c0b21d3236618945143c55ecfe6d94281\n"
         },
         {
             "id": 1037,
@@ -148412,7 +148584,7 @@
                     "name": "xlm"
                 }
             ],
-            "last_checked_revision": "565d727409f4fbf3a4f5d995aa7190f33c3e6e86\n"
+            "last_checked_revision": "1a57e4167915780c9ba458ff6f3ad5a18e048ee4\n"
         },
         {
             "id": 1038,
@@ -148438,7 +148610,7 @@
                     "name": "llama_cpp"
                 }
             ],
-            "last_checked_revision": "f847f47ac4bb4f1724b619b177151eb465f277a1\n"
+            "last_checked_revision": "d0296313100ebd633c34232cdc16bac27974732f\n"
         },
         {
             "id": 1039,
@@ -148824,7 +148996,7 @@
                     "name": "float8_experimental"
                 }
             ],
-            "last_checked_revision": "277ae95067106a273d394aa9ce6080a29fa62371\n"
+            "last_checked_revision": "b0c0fd15d98dfd96f5249fa1bc947fb1a5147c0e\n"
         },
         {
             "id": 1042,
@@ -148930,7 +149102,7 @@
                     "name": "user_agents"
                 }
             ],
-            "last_checked_revision": "dc8e7fe5622d0921d9736793e7c2d219a0588dde\n"
+            "last_checked_revision": "70ed01b9688c4c1b1171ea7d512a041352bcd702\n"
         },
         {
             "id": 1043,
@@ -149690,7 +149862,7 @@
                     "name": "jlrpy"
                 }
             ],
-            "last_checked_revision": "3abfb288ad7e7e896f006a1ad8935411c68999b0\n"
+            "last_checked_revision": "478abe29da7246ad2c14b65d52e3953c4b096535\n"
         },
         {
             "id": 1051,
@@ -150480,7 +150652,7 @@
                     "name": "sentry_dramatiq"
                 }
             ],
-            "last_checked_revision": "2566e13148297c48c310d8a1e8a501c3167e07a1\n"
+            "last_checked_revision": "d117948969b0ec53a79fddfd81d070327b5c4180\n"
         },
         {
             "id": 1060,
@@ -151802,13 +151974,13 @@
                     "name": "sglang"
                 }
             ],
-            "last_checked_revision": "ac8f33439c25e6fb05eba79e7932cbbadd068174\n"
+            "last_checked_revision": "f7e088dde46c641a0323e619954c385966af176f\n"
         },
         {
             "id": 1073,
             "url": "https://github.com/procrastinate-org/procrastinate",
             "description": "PostgreSQL-based Task Queue for Python",
-            "stars": 748,
+            "stars": 750,
             "source_graph_repo_id": 40616468,
             "dependencies": [
                 {
@@ -152316,7 +152488,7 @@
                     "name": "langchain_text_splitters"
                 }
             ],
-            "last_checked_revision": "edd18395db0014bf74a583e0dbd693f9a6e4de75\n"
+            "last_checked_revision": "79d6215d3270475507707879abfc639e413ccf41\n"
         },
         {
             "id": 1076,
@@ -152468,7 +152640,7 @@
                     "name": "asgi"
                 }
             ],
-            "last_checked_revision": "91b719e85e298b6694a5aaa049c05ab505061ed4\n"
+            "last_checked_revision": "b3c613b9a5e3265a7e468e7c62d1a14df1e057df\n"
         },
         {
             "id": 1078,
@@ -152844,7 +153016,7 @@
                     "name": "tkhelper"
                 }
             ],
-            "last_checked_revision": "02e3a7138b389b810a87d37380f7c638ae9e1c27\n"
+            "last_checked_revision": "c6d0cc7cd1df6a2776e6e826ae4eae6969a00927\n"
         },
         {
             "id": 1080,
@@ -153274,13 +153446,13 @@
                     "name": "concurrent_log_handler"
                 }
             ],
-            "last_checked_revision": "039df1ca1d7b4d27fde73aba508c9dcbbd03cd0c\n"
+            "last_checked_revision": "c33171f75d0e3cd611aba3b51cbe17ad1ec3bd7b\n"
         },
         {
             "id": 1083,
             "url": "https://github.com/flexflow/FlexFlow",
             "description": "FlexFlow Serve: Low-Latency, High-Performance LLM Serving",
-            "stars": 1547,
+            "stars": 1551,
             "source_graph_repo_id": 39984587,
             "dependencies": [
                 {
@@ -154122,7 +154294,7 @@
                     "name": "phi"
                 }
             ],
-            "last_checked_revision": "3ef7b82ed917f2f516d54bd381030c7b81b092e3\n"
+            "last_checked_revision": "a7e6d75bdf72dddc9794e81f96ada9995d631e06\n"
         },
         {
             "id": 1089,
@@ -155894,7 +156066,7 @@
                     "name": "pytest_asyncio"
                 }
             ],
-            "last_checked_revision": "faee3ec6a9b6e9ba13c8f3b6229c4128bf8177f9\n"
+            "last_checked_revision": "fdc3a6701788f4a6b906a262467f1f12b23b21be\n"
         },
         {
             "id": 1097,
@@ -156116,7 +156288,7 @@
                     "name": "pipmaster"
                 }
             ],
-            "last_checked_revision": "7468f4414c81c9a880fcc2fd7542dbf17d80a0a2\n"
+            "last_checked_revision": "145267a8e100ccf473e6f86c0db729cf5d47163e\n"
         },
         {
             "id": 1098,
@@ -156278,7 +156450,7 @@
                     "name": "internal_source"
                 }
             ],
-            "last_checked_revision": "3b2ba61bf5696a1ec79907c23f3da0ed2bd51c50\n"
+            "last_checked_revision": "412e5595728101f449edd5038d28c78ac0691586\n"
         },
         {
             "id": 1099,
@@ -157498,7 +157670,7 @@
                     "name": "pbr"
                 }
             ],
-            "last_checked_revision": "3eae9ed2c3b303509f197a6a8f92e5bfd40dc8c9\n"
+            "last_checked_revision": "f850b731b221d5ed0d414664c5a7f8bd07db28b1\n"
         },
         {
             "id": 1106,
@@ -158964,7 +159136,7 @@
                     "name": "wikitextparser"
                 }
             ],
-            "last_checked_revision": "81074d5fc9cc2835ddede0ea35507f13ed7e2c08\n"
+            "last_checked_revision": "d3c710aca93864d08e1b7b1f1c3ec038ffcdd648\n"
         },
         {
             "id": 1117,
@@ -160068,7 +160240,7 @@
             "id": 1124,
             "url": "https://github.com/pulumi/examples",
             "description": "Infrastructure, containers, and serverless apps to AWS, Azure, GCP, and Kubernetes... all deployed with Pulumi",
-            "stars": 2302,
+            "stars": 2305,
             "source_graph_repo_id": 36274130,
             "dependencies": [
                 {
@@ -160702,7 +160874,7 @@
                     "name": "GEOM"
                 }
             ],
-            "last_checked_revision": "316934de9771ea76b566b61bb94a30c373045942\n"
+            "last_checked_revision": "c0b86ea01659fcbf151165437f8b05a58ae989ba\n"
         },
         {
             "id": 1126,
@@ -161838,6 +162010,10 @@
                     "name": "faker"
                 },
                 {
+                    "id": 823,
+                    "name": "pyvis"
+                },
+                {
                     "id": 826,
                     "name": "retrying"
                 },
@@ -161984,6 +162160,10 @@
                 {
                     "id": 2556,
                     "name": "atlassian"
+                },
+                {
+                    "id": 2668,
+                    "name": "tldextract"
                 },
                 {
                     "id": 2720,
@@ -162438,6 +162618,10 @@
                     "name": "astrapy"
                 },
                 {
+                    "id": 5226,
+                    "name": "langchain_core"
+                },
+                {
                     "id": 5235,
                     "name": "openllm"
                 },
@@ -162724,9 +162908,13 @@
                 {
                     "id": 8326,
                     "name": "scrapfly"
+                },
+                {
+                    "id": 8391,
+                    "name": "pyseccomp"
                 }
             ],
-            "last_checked_revision": "038d5105b684e5286b5771e7722ad3a9e3e8ec75\n"
+            "last_checked_revision": "ab27a52e7e12dd2b796c86f13b96d8fd917779b8\n"
         },
         {
             "id": 1130,
@@ -162760,12 +162948,28 @@
                     "name": "requests"
                 },
                 {
+                    "id": 29,
+                    "name": "aiohttp"
+                },
+                {
                     "id": 39,
                     "name": "streamlit"
                 },
                 {
+                    "id": 53,
+                    "name": "PyPDF2"
+                },
+                {
+                    "id": 62,
+                    "name": "app"
+                },
+                {
                     "id": 68,
                     "name": "sqlalchemy"
+                },
+                {
+                    "id": 77,
+                    "name": "dotenv"
                 },
                 {
                     "id": 82,
@@ -162804,6 +163008,10 @@
                     "name": "vertexai"
                 },
                 {
+                    "id": 595,
+                    "name": "backoff"
+                },
+                {
                     "id": 611,
                     "name": "fitz"
                 },
@@ -162816,12 +163024,24 @@
                     "name": "werkzeug"
                 },
                 {
+                    "id": 1068,
+                    "name": "docx"
+                },
+                {
+                    "id": 1310,
+                    "name": "streamlit_drawable_canvas"
+                },
+                {
                     "id": 1356,
                     "name": "functions_framework"
                 },
                 {
                     "id": 1466,
                     "name": "nox"
+                },
+                {
+                    "id": 1745,
+                    "name": "fpdf"
                 },
                 {
                     "id": 2894,
@@ -162836,11 +163056,19 @@
                     "name": "langchain_google_vertexai"
                 },
                 {
+                    "id": 7259,
+                    "name": "st_pages"
+                },
+                {
                     "id": 7908,
                     "name": "langchain_google_alloydb_pg"
+                },
+                {
+                    "id": 8390,
+                    "name": "pytomlpp"
                 }
             ],
-            "last_checked_revision": "3e1a13557bbfbb082de0f793b85c2ac439ad9539\n"
+            "last_checked_revision": "1ddfab0b07322ec2e0f1a1e08621a52f8e716f37\n"
         },
         {
             "id": 1131,
@@ -165425,7 +165653,7 @@
                     "name": "outlines"
                 }
             ],
-            "last_checked_revision": "516b52b34101db89d9a0c40c071ab999ba328250\n"
+            "last_checked_revision": "e95e67a000a5e697a9f60f1358c8b8654d477819\n"
         },
         {
             "id": 1156,
@@ -166637,7 +166865,7 @@
                     "name": "bmemcached"
                 }
             ],
-            "last_checked_revision": "b75ea43aec920c14bda7fb5a556612cd58dc2016\n"
+            "last_checked_revision": "13d726b15cea76b78fea5bd29cced89b1db39ce3\n"
         },
         {
             "id": 1164,
@@ -168685,7 +168913,7 @@
                     "name": "langconv"
                 }
             ],
-            "last_checked_revision": "5cee643d0c759a737c71a7767feb7e8962c71301\n"
+            "last_checked_revision": "d05ef3458896a4690cec89b2da56c6e5899fda68\n"
         },
         {
             "id": 1185,
@@ -169345,7 +169573,7 @@
                     "name": "tre"
                 }
             ],
-            "last_checked_revision": "ddbbffe70fc6a8fe5d0b430afc4c18116f7ff993\n"
+            "last_checked_revision": "bdb736e6db39ede7ad789f707959c74f869eb39f\n"
         },
         {
             "id": 1191,
@@ -170869,7 +171097,7 @@
                     "name": "ipypublish"
                 }
             ],
-            "last_checked_revision": "f1ebe099ea168988b365ee72ce08543b127826e1\n"
+            "last_checked_revision": "d948254a738652a8af5b58e8ab48ed893819bb01\n"
         },
         {
             "id": 1207,
@@ -173808,7 +174036,7 @@
                     "name": "resc_backend"
                 }
             ],
-            "last_checked_revision": "6b126e7eb69e6fa3f33d891e342ce59ca3e44d2c\n"
+            "last_checked_revision": "060f66dbf0933b280f84c4b9434afd2aaae5ed53\n"
         },
         {
             "id": 1239,
@@ -174869,7 +175097,7 @@
                     "name": "cloudinary"
                 }
             ],
-            "last_checked_revision": "64bbc120de1694ee383f940a4ba56993c6959b8b\n"
+            "last_checked_revision": "6737e5f4b210cd84953fc3dbc114c91b58921e92\n"
         },
         {
             "id": 1250,
@@ -175043,7 +175271,7 @@
                     "name": "kiwipiepy"
                 }
             ],
-            "last_checked_revision": "7930b51a6defb34a952c48f2777e3ce6a912703f\n"
+            "last_checked_revision": "07312abea1e3c6c86825bd3d5579de0d54480f96\n"
         },
         {
             "id": 1251,
@@ -175069,7 +175297,7 @@
                     "name": "unstructured"
                 }
             ],
-            "last_checked_revision": "858fed5704ef9b60c26547dd8dee5d681561a2b5\n"
+            "last_checked_revision": "ab363435005c40885af62277d1dc59922252b66b\n"
         },
         {
             "id": 1252,
@@ -175405,7 +175633,7 @@
                     "name": "constant"
                 }
             ],
-            "last_checked_revision": "50225295c28d39603eff73d21c4542738d39b927\n"
+            "last_checked_revision": "2610c23b54964d647b51981c26a347ba39e7c092\n"
         },
         {
             "id": 1256,
@@ -175941,7 +176169,7 @@
                     "name": "climage"
                 }
             ],
-            "last_checked_revision": "2c68e0d414b9343b915b8451cc724ba133243a19\n"
+            "last_checked_revision": "808e94b3d2bf2cdf504ce4f1770d896b7323240d\n"
         },
         {
             "id": 1263,
@@ -176191,6 +176419,10 @@
                     "name": "src"
                 },
                 {
+                    "id": 2883,
+                    "name": "msrest"
+                },
+                {
                     "id": 7431,
                     "name": "teams"
                 },
@@ -176207,7 +176439,7 @@
                     "name": "msgraph"
                 }
             ],
-            "last_checked_revision": "54fe1f0a58da6d72f0c3abdc9c5db6d2445218fa\n"
+            "last_checked_revision": "51e8a1918246b72baa0cf012d15b44b71091f9ed\n"
         },
         {
             "id": 1266,
@@ -176689,7 +176921,7 @@
             "id": 1268,
             "url": "https://github.com/saltyorg/Saltbox",
             "description": "Ansible-based solution for rapidly deploying a Docker containerized cloud media server.",
-            "stars": 553,
+            "stars": 555,
             "source_graph_repo_id": 54609929,
             "dependencies": [
                 {
@@ -176717,7 +176949,7 @@
                     "name": "CloudFlare"
                 }
             ],
-            "last_checked_revision": "849bc32a9d468f068eef2ec5f49a067821115017\n"
+            "last_checked_revision": "d828e005c83d9fb925565defac9ea12eda6786a3\n"
         },
         {
             "id": 1269,
@@ -176731,6 +176963,10 @@
                     "name": "fastapi"
                 },
                 {
+                    "id": 12,
+                    "name": "pandas"
+                },
+                {
                     "id": 13,
                     "name": "pytest"
                 },
@@ -176741,6 +176977,10 @@
                 {
                     "id": 15,
                     "name": "torch"
+                },
+                {
+                    "id": 16,
+                    "name": "sklearn"
                 },
                 {
                     "id": 19,
@@ -176807,12 +177047,24 @@
                     "name": "botocore"
                 },
                 {
+                    "id": 237,
+                    "name": "polars"
+                },
+                {
                     "id": 378,
                     "name": "gi"
                 },
                 {
+                    "id": 439,
+                    "name": "torchaudio"
+                },
+                {
                     "id": 452,
                     "name": "onnxruntime"
+                },
+                {
+                    "id": 468,
+                    "name": "onnx"
                 },
                 {
                     "id": 497,
@@ -176821,6 +177073,10 @@
                 {
                     "id": 509,
                     "name": "docutils"
+                },
+                {
+                    "id": 524,
+                    "name": "tensorrt"
                 },
                 {
                     "id": 628,
@@ -176847,8 +177103,16 @@
                     "name": "statsd"
                 },
                 {
+                    "id": 1027,
+                    "name": "jupyterlab"
+                },
+                {
                     "id": 2060,
                     "name": "skbuild"
+                },
+                {
+                    "id": 2415,
+                    "name": "pycuda"
                 },
                 {
                     "id": 4211,
@@ -176913,9 +177177,13 @@
                 {
                     "id": 7959,
                     "name": "amazon_kinesis_video_consumer_library"
+                },
+                {
+                    "id": 8392,
+                    "name": "pynvbufsurfacegenerator"
                 }
             ],
-            "last_checked_revision": "8aa8256408605bb2b0ded0926019b8b425b0e3fa\n"
+            "last_checked_revision": "4d48d0092900eb6bcdcfd12e3ed73d5eeb40d023\n"
         },
         {
             "id": 1270,
@@ -176993,7 +177261,7 @@
                     "name": "alembic_postgresql_enum"
                 }
             ],
-            "last_checked_revision": "7adfdeab5458ecda79ea1af46fbdd5b4551c92e8\n"
+            "last_checked_revision": "cdb5a894540804f9946b647b7b12aa987b0bd6d1\n"
         },
         {
             "id": 1271,
@@ -177176,7 +177444,7 @@
                     "name": "agents_v2"
                 }
             ],
-            "last_checked_revision": "a3463b96dfc7cba28c7511eafce56917cd5d1127\n"
+            "last_checked_revision": "00cbe5a1b42d86aaed0b421fddeba8a09f6cf8bc\n"
         },
         {
             "id": 1275,
@@ -178442,7 +178710,7 @@
                     "name": "url_normalize"
                 }
             ],
-            "last_checked_revision": "cccb7b74ffaaa008aa219f7f088c5e2e5b2d84df\n"
+            "last_checked_revision": "c78b693f563276bc6744431885aa6371589a0361\n"
         },
         {
             "id": 1288,
@@ -178964,7 +179232,7 @@
             "id": 1292,
             "url": "https://github.com/statmike/vertex-ai-mlops",
             "description": "Google Cloud Platform Vertex AI end-to-end workflows for machine learning operations",
-            "stars": 421,
+            "stars": 422,
             "source_graph_repo_id": 56926733,
             "dependencies": [
                 {
@@ -179004,7 +179272,7 @@
                     "name": "tensorflow_io"
                 }
             ],
-            "last_checked_revision": "b3a90807321cbad589e891abc45e86f9ce8e0509\n"
+            "last_checked_revision": "b24a508c419d83682b2585b9df18da0201a7022e\n"
         },
         {
             "id": 1293,
@@ -179230,6 +179498,10 @@
                     "name": "rembg"
                 },
                 {
+                    "id": 4204,
+                    "name": "psd_tools"
+                },
+                {
                     "id": 4983,
                     "name": "folder_paths"
                 },
@@ -179272,9 +179544,13 @@
                 {
                     "id": 8330,
                     "name": "blind_watermark"
+                },
+                {
+                    "id": 8393,
+                    "name": "node_helpers"
                 }
             ],
-            "last_checked_revision": "8cf4339635972925c98edbc8a4f4f394becd9c55\n"
+            "last_checked_revision": "d09eeb3e3c12da0ef5095b14b990a0135c430b6c\n"
         },
         {
             "id": 1294,
@@ -179388,6 +179664,10 @@
                     "name": "openai"
                 },
                 {
+                    "id": 184,
+                    "name": "utils"
+                },
+                {
                     "id": 185,
                     "name": "huggingface_hub"
                 },
@@ -179480,7 +179760,7 @@
                     "name": "whatthepatch"
                 }
             ],
-            "last_checked_revision": "110c53058256e0bf58c2aa0b7d86d4b113a373b3\n"
+            "last_checked_revision": "c37a474dc523025a9e505c4b027c8cef42a78845\n"
         },
         {
             "id": 1295,
@@ -179830,6 +180110,10 @@
                 {
                     "id": 51,
                     "name": "qdrant_client"
+                },
+                {
+                    "id": 54,
+                    "name": "loguru"
                 },
                 {
                     "id": 71,
@@ -180272,7 +180556,7 @@
                     "name": "json_repair"
                 }
             ],
-            "last_checked_revision": "6ec37be65b597990d51ce9cc1da42fc777c60384\n"
+            "last_checked_revision": "7f39dd0997d5df8f53469984e71ee89ab191fa59\n"
         },
         {
             "id": 1297,
@@ -180428,6 +180712,10 @@
                     "name": "stripe"
                 },
                 {
+                    "id": 3997,
+                    "name": "langsmith"
+                },
+                {
                     "id": 5226,
                     "name": "langchain_core"
                 },
@@ -180452,7 +180740,7 @@
                     "name": "propelauth_fastapi"
                 }
             ],
-            "last_checked_revision": "57cb4454c71df4bc451679db938bbac07f202c50\n"
+            "last_checked_revision": "cf82c515da5a8f16be449681bf9087fd0a978563\n"
         },
         {
             "id": 1299,
@@ -180515,7 +180803,7 @@
                     "name": "aiomysql"
                 }
             ],
-            "last_checked_revision": "3089e5f2702b3e13e9f266caddd811c42fd540c6\n"
+            "last_checked_revision": "fa356b8bbb87084e3ff361e2dc89b160c2654fe1\n"
         },
         {
             "id": 1301,
@@ -180569,7 +180857,7 @@
                     "name": "cherche"
                 }
             ],
-            "last_checked_revision": "fbd685e67ee59d4e12f48aa0270fdb9ef9c67b23\n"
+            "last_checked_revision": "229dc97aabe81d47113abbec882f074a25506077\n"
         },
         {
             "id": 1302,
@@ -180801,7 +181089,7 @@
                     "name": "edge_tts"
                 }
             ],
-            "last_checked_revision": "730c2a461a66c38fc2a62f341bace8712b77d2bf\n"
+            "last_checked_revision": "6408c31b7f14a659d77415e89b48c57b226c54b4\n"
         },
         {
             "id": 1304,
@@ -180819,7 +181107,7 @@
                     "name": "uvicorn"
                 }
             ],
-            "last_checked_revision": "e6b0eaa46ddd9dd467dc800932020b46769128a9\n"
+            "last_checked_revision": "25158eee556087bc633658b6aece651651aaf0df\n"
         },
         {
             "id": 1305,
@@ -181227,7 +181515,7 @@
                     "name": "dsp"
                 }
             ],
-            "last_checked_revision": "50fc5c98686ecf037d80ea6632a8b81295cca7ea\n"
+            "last_checked_revision": "9f3e6eb49cefe4257d37fa0bdda9f9075d9c4572\n"
         },
         {
             "id": 1307,
@@ -181665,6 +181953,10 @@
                     "name": "requests"
                 },
                 {
+                    "id": 31,
+                    "name": "yaml"
+                },
+                {
                     "id": 34,
                     "name": "uvicorn"
                 },
@@ -181701,11 +181993,15 @@
                     "name": "optimum"
                 },
                 {
+                    "id": 3070,
+                    "name": "trl"
+                },
+                {
                     "id": 7651,
                     "name": "inference_api"
                 }
             ],
-            "last_checked_revision": "e5344e76c28ce44f4ccf31c8c81c69eb56693042\n"
+            "last_checked_revision": "498f92bd0b0de73716cabb9fc4920ffe51900863\n"
         },
         {
             "id": 1310,
@@ -182131,7 +182427,7 @@
                     "name": "metagpt"
                 }
             ],
-            "last_checked_revision": "7a877473327a5aa6fd75cc4930b9dd9e82013529\n"
+            "last_checked_revision": "ddfc4062b4d3ec6b435e849dbb34e3f04ef4697f\n"
         },
         {
             "id": 1313,
@@ -182865,7 +183161,7 @@
                     "name": "integration_utils"
                 }
             ],
-            "last_checked_revision": "8ac4e77caf3bb9f0c7fe68dffe2bd654b3db55e3\n"
+            "last_checked_revision": "1be880ab6cc49aeeaae4a0b4e6d6d2a0a327c9c2\n"
         },
         {
             "id": 1320,
@@ -184971,7 +185267,7 @@
                     "name": "uuid_utils"
                 }
             ],
-            "last_checked_revision": "1ebf5a29c182b9881d5ed41020b43e914d806c12\n"
+            "last_checked_revision": "24f7237ee024aa531ac54507cc66f5786245231f\n"
         },
         {
             "id": 1345,
@@ -185067,7 +185363,7 @@
                     "name": "tarsier"
                 }
             ],
-            "last_checked_revision": "9a648b1b2df4c104cdee51001fb2adfe0f1fd547\n"
+            "last_checked_revision": "667257e426a933e0f38ef4e3c08d53c4bc4379f1\n"
         },
         {
             "id": 1347,
@@ -186289,7 +186585,7 @@
                     "name": "easydel"
                 }
             ],
-            "last_checked_revision": "8ce811941fc8beab6c1e18b92cbe834c1b2455a9\n"
+            "last_checked_revision": "968e0bf8fb39b33374ca71458b9b3b14f4c65497\n"
         },
         {
             "id": 1360,
@@ -188230,7 +188526,7 @@
                     "name": "diskcache"
                 }
             ],
-            "last_checked_revision": "f58c12462b48c0d7ebcd8b010e6255b1c891ecce\n"
+            "last_checked_revision": "2af77c8e49c13a69241c7a6c4e97a4f6d608de56\n"
         },
         {
             "id": 1379,
@@ -189434,7 +189730,7 @@
                     "name": "langserve"
                 }
             ],
-            "last_checked_revision": "25aaa42ff59e1ee8bd602172486d9d86eda0e26a\n"
+            "last_checked_revision": "c53c823417166f5c94ff3f89e59ee7960adb0c37\n"
         },
         {
             "id": 1395,
@@ -189704,7 +190000,7 @@
                     "name": "reload_data"
                 }
             ],
-            "last_checked_revision": "46e00b310fa33d239361c32e060b92747dff4be5\n"
+            "last_checked_revision": "24eb20e414ac5e623939757ad62fbfba1e2160a8\n"
         },
         {
             "id": 1396,
@@ -190812,7 +191108,7 @@
                     "name": "patch"
                 }
             ],
-            "last_checked_revision": "b82cf45edeb3d92bca54c54450386caa036541ec\n"
+            "last_checked_revision": "c7d5fab14eb903948600e6167903216278375389\n"
         },
         {
             "id": 1406,
@@ -191087,7 +191383,7 @@
                     "name": "sqlean"
                 }
             ],
-            "last_checked_revision": "7a9094fc80b67f97d5b2bbf519aa249c63fb80d7\n"
+            "last_checked_revision": "40e73008ac11275335abf934712a7880f7078226\n"
         },
         {
             "id": 1408,
@@ -191271,7 +191567,7 @@
                     "name": "keyring"
                 }
             ],
-            "last_checked_revision": "0192bee2338df6788dd11c881a394e8fff1a42ed\n"
+            "last_checked_revision": "4b97cd40c4817af84b9798532940804791b28c81\n"
         },
         {
             "id": 1410,
@@ -191517,7 +191813,7 @@
                     "name": "openparse"
                 }
             ],
-            "last_checked_revision": "39c7f33f557ac2e6a430dc88dfcfffb391444ec2\n"
+            "last_checked_revision": "f6af3d41a3c23f62fd24b4960f34617fe687162b\n"
         },
         {
             "id": 1411,
@@ -191883,13 +192179,13 @@
                     "name": "ilock"
                 }
             ],
-            "last_checked_revision": "d623710939bf8f194e53a5c6d901d066122bcf4b\n"
+            "last_checked_revision": "f226751521b79625fd3c68ce66141f3a091debfa\n"
         },
         {
             "id": 1414,
             "url": "https://github.com/cohere-ai/notebooks",
             "description": "Code examples and jupyter notebooks for the Cohere Platform",
-            "stars": 329,
+            "stars": 330,
             "source_graph_repo_id": 56582054,
             "dependencies": [
                 {
@@ -191937,7 +192233,7 @@
                     "name": "cohere"
                 }
             ],
-            "last_checked_revision": "e100c12bb4c7190d596f69234cb478d1b91c192d\n"
+            "last_checked_revision": "d282d30443b19f6e68cccd973f75df2677c1d294\n"
         },
         {
             "id": 1415,
@@ -192173,7 +192469,7 @@
                     "name": "seleniumwire"
                 }
             ],
-            "last_checked_revision": "b03cdd7fdb72a1005b84502b104038af6d3a574d\n"
+            "last_checked_revision": "ae404d720dc3e1f437618e9bd800544fbca10993\n"
         },
         {
             "id": 1417,
@@ -192443,7 +192739,7 @@
                     "name": "tinychart"
                 }
             ],
-            "last_checked_revision": "abeaa435e5bcb39f2c4fe3b38b066869d14a93dc\n"
+            "last_checked_revision": "44c3579074c325f46a16b20f8e324908c954fc10\n"
         },
         {
             "id": 1420,
@@ -192831,7 +193127,7 @@
                     "name": "instructor"
                 }
             ],
-            "last_checked_revision": "69d4dde24baa20a8bd5e32679d1c741541634315\n"
+            "last_checked_revision": "b7ab4e5493624cbf10370d93a983c5ab3fd5a42a\n"
         },
         {
             "id": 1424,
@@ -193415,7 +193711,7 @@
                     "name": "pyqttoast"
                 }
             ],
-            "last_checked_revision": "b438c9cf10da2e7f775aed123bf8f3ddd5ff2b49\n"
+            "last_checked_revision": "49f07f1ef125a9fea340af55077ef1aeada3050e\n"
         },
         {
             "id": 1428,
@@ -193739,6 +194035,10 @@
                     "name": "fastapi"
                 },
                 {
+                    "id": 13,
+                    "name": "pytest"
+                },
+                {
                     "id": 18,
                     "name": "setuptools"
                 },
@@ -193751,11 +194051,15 @@
                     "name": "pydantic"
                 },
                 {
+                    "id": 77,
+                    "name": "dotenv"
+                },
+                {
                     "id": 251,
                     "name": "playwright"
                 }
             ],
-            "last_checked_revision": "1ef307cb6fa2513cfa0b4e267c27785e28afb1d5\n"
+            "last_checked_revision": "8911ddf10c435a6c32e8e47a8c3fe64b6c25e5a2\n"
         },
         {
             "id": 1432,
@@ -194565,7 +194869,7 @@
                     "name": "execjs"
                 }
             ],
-            "last_checked_revision": "478db4cc4ba5958515da52473efa85f950cf39b7\n"
+            "last_checked_revision": "5e145c31b9a323f1ec15d206e6df6609483ad32d\n"
         },
         {
             "id": 1437,
@@ -194737,7 +195041,7 @@
                     "name": "deprecation"
                 }
             ],
-            "last_checked_revision": "4386ba50126e83d6312a2d567efa3a3dc95f596c\n"
+            "last_checked_revision": "bfa477a262866ca7c9ae5fe300ee6e154221d4c6\n"
         },
         {
             "id": 1439,
@@ -194807,7 +195111,7 @@
                     "name": "e2b_code_interpreter"
                 }
             ],
-            "last_checked_revision": "1f5a26f3a898449eb8c538d586e8c36054b2240f\n"
+            "last_checked_revision": "0ad22076847af492473b0f91a13ad5e5e705d725\n"
         },
         {
             "id": 1440,
@@ -195165,6 +195469,10 @@
                     "name": "intel_extension_for_pytorch"
                 },
                 {
+                    "id": 534,
+                    "name": "torch_xla"
+                },
+                {
                     "id": 623,
                     "name": "more_itertools"
                 },
@@ -195261,6 +195569,10 @@
                     "name": "lpips"
                 },
                 {
+                    "id": 5683,
+                    "name": "onediff"
+                },
+                {
                     "id": 5821,
                     "name": "clip_interrogator"
                 },
@@ -195319,9 +195631,17 @@
                 {
                     "id": 8106,
                     "name": "extcolors"
+                },
+                {
+                    "id": 8394,
+                    "name": "torch_migraphx"
+                },
+                {
+                    "id": 8395,
+                    "name": "mulankit"
                 }
             ],
-            "last_checked_revision": "e2af4542bba594e318b3b2e34e47dbe0c771e3bf\n"
+            "last_checked_revision": "f5283c3791ad939e991d4372bedf7a6ee3491a65\n"
         },
         {
             "id": 1441,
@@ -195343,11 +195663,19 @@
                     "name": "setuptools"
                 },
                 {
+                    "id": 348,
+                    "name": "django"
+                },
+                {
+                    "id": 910,
+                    "name": "ninja"
+                },
+                {
                     "id": 8107,
                     "name": "scalar_fastapi"
                 }
             ],
-            "last_checked_revision": "3d672ad9876156d2f8621589e2f9fd09d80557fa\n"
+            "last_checked_revision": "6fc6047f31f21d2f9cde5f229616a19ee89dcf7f\n"
         },
         {
             "id": 1442,
@@ -195567,7 +195895,7 @@
                     "name": "py_expression_eval"
                 }
             ],
-            "last_checked_revision": "8560571d647ca478e6ccc052e2cd13a2177fadcf\n"
+            "last_checked_revision": "f96ef0654929cbf5e242f0c3d50a666c74bc8449\n"
         },
         {
             "id": 1444,
@@ -195791,7 +196119,7 @@
                     "name": "pybase64"
                 }
             ],
-            "last_checked_revision": "4a70f23a9e2a3f7ec8b6d70d434d430cd50343d4\n"
+            "last_checked_revision": "c485dfcf50114ff4a1dff84b55ed7f6c6373e515\n"
         },
         {
             "id": 1446,
@@ -196195,7 +196523,7 @@
                     "name": "sdl2"
                 }
             ],
-            "last_checked_revision": "8c7b7b7e76bf36e009ed08f35a4ad7391dd14a4d\n"
+            "last_checked_revision": "f2f3ea28868f344f176f5bc197bfdc6d2dd9d1a8\n"
         },
         {
             "id": 1450,
@@ -196477,6 +196805,10 @@
                     "name": "openai"
                 },
                 {
+                    "id": 190,
+                    "name": "locust"
+                },
+                {
                     "id": 399,
                     "name": "orjson"
                 },
@@ -196509,7 +196841,7 @@
                     "name": "haystack_integrations"
                 }
             ],
-            "last_checked_revision": "9ea5cbd587c3dfb766e18bb4c6ef02dec4132034\n"
+            "last_checked_revision": "5b9fde34f30b60ced124bf1dd9394acda98c42f7\n"
         },
         {
             "id": 1455,
@@ -197295,7 +197627,7 @@
                     "name": "pytest_fixture_classes"
                 }
             ],
-            "last_checked_revision": "4a84b20bc23dca16b0a6143aea0a02d2da2306de\n"
+            "last_checked_revision": "74f24f616629fd86dc397681c06f648c57991992\n"
         },
         {
             "id": 1462,
@@ -197557,7 +197889,7 @@
                     "name": "fuzzywuzzy"
                 }
             ],
-            "last_checked_revision": "157500bd6144ac6b6fc97a29a5abdf3314378cc3\n"
+            "last_checked_revision": "6e97be2220a798f8fe094767371aa99d8e57e7bb\n"
         },
         {
             "id": 1466,
@@ -197667,7 +197999,7 @@
                     "name": "rag_config"
                 }
             ],
-            "last_checked_revision": "aac96d03ba505c05863f1503c715441446cc0f0e\n"
+            "last_checked_revision": "1e63be3eedc483e54f3af87a93f3d7b638bd16ef\n"
         },
         {
             "id": 1467,
@@ -198159,7 +198491,7 @@
                     "name": "defog_data"
                 }
             ],
-            "last_checked_revision": "71d44bc51b6feba2ebddc2eb98e6430ad10ec0e6\n"
+            "last_checked_revision": "96c36dece2b372429b9dc44f885eb9089906b9b6\n"
         },
         {
             "id": 1471,
@@ -198321,6 +198653,10 @@
                     "name": "pandas"
                 },
                 {
+                    "id": 14,
+                    "name": "numpy"
+                },
+                {
                     "id": 19,
                     "name": "requests"
                 },
@@ -198429,7 +198765,7 @@
                     "name": "lavague"
                 }
             ],
-            "last_checked_revision": "6ccb026e8070d98c8f93896f369ee06a2affec56\n"
+            "last_checked_revision": "df7af9a93e676925824192ea7516e9f40847c4ca\n"
         },
         {
             "id": 1474,
@@ -198819,13 +199155,13 @@
                     "name": "swebench"
                 }
             ],
-            "last_checked_revision": "c37ba5d8860214469eb43bae986fd39405b9eee7\n"
+            "last_checked_revision": "9a13d3abffe56367b44b3de4768a70fd173a7aeb\n"
         },
         {
             "id": 1479,
             "url": "https://github.com/jianzfb/antgo",
             "description": "Machine Learning Experiment Manage Platform",
-            "stars": 214,
+            "stars": 216,
             "source_graph_repo_id": 55301173,
             "dependencies": [
                 {
@@ -199377,7 +199713,7 @@
                     "name": "julep"
                 }
             ],
-            "last_checked_revision": "d7bef51da55bc219916cf2d70af1dd796388a85a\n"
+            "last_checked_revision": "d734550058430bc4090d820fc5459aa164776c3b\n"
         },
         {
             "id": 1482,
@@ -199567,7 +199903,7 @@
                     "name": "snoop"
                 }
             ],
-            "last_checked_revision": "ea67743eba1bd1db6724ab00a9a79b60ad3c97f2\n"
+            "last_checked_revision": "246b84357ff6e0415fe5cb7fd97b622fb9bc9032\n"
         },
         {
             "id": 1483,
@@ -200001,7 +200337,7 @@
                     "name": "raiutils"
                 }
             ],
-            "last_checked_revision": "18e902fd288cac58afa8e43eb69ef534d016ce4a\n"
+            "last_checked_revision": "75568dca0e38fe9d66b8cbad6e02a912be212f99\n"
         },
         {
             "id": 1484,
@@ -200107,7 +200443,7 @@
                     "name": "pyht"
                 }
             ],
-            "last_checked_revision": "650a2b4da48399c9e8004699c8e9eb4d59f4733a\n"
+            "last_checked_revision": "624cc1e987c22b5d30080fd3e5c5673436a4a322\n"
         },
         {
             "id": 1485,
@@ -200739,7 +201075,7 @@
                     "name": "pyctcdecode"
                 }
             ],
-            "last_checked_revision": "a8299282e6686ff94519b7a6acbb61dcf7942116\n"
+            "last_checked_revision": "d17c27d779fa6177088b8372185f78a3e77cfc8e\n"
         },
         {
             "id": 1487,
@@ -201185,7 +201521,7 @@
                     "name": "marimo"
                 }
             ],
-            "last_checked_revision": "1cba5aae9c02fe3d9b50292784f22f6530b2b93d\n"
+            "last_checked_revision": "727605ae9c4a861411c8ed24f2131e0a1b046bea\n"
         },
         {
             "id": 1490,
@@ -201273,7 +201609,7 @@
                     "name": "litellm"
                 }
             ],
-            "last_checked_revision": "3b09281d749542b07dbbc389a703fa8a25678964\n"
+            "last_checked_revision": "f04528f785ea32c98012ba83c72950b4808592d7\n"
         },
         {
             "id": 1492,
@@ -201505,7 +201841,7 @@
                     "name": "logfire"
                 }
             ],
-            "last_checked_revision": "80e22b2947f3658ff2ed6027e89452b8ec74f150\n"
+            "last_checked_revision": "f95cf25ce52b7f986081d9fb9691b0ee22e51ce1\n"
         },
         {
             "id": 1494,
@@ -201579,7 +201915,7 @@
                     "name": "chainlit"
                 }
             ],
-            "last_checked_revision": "7480767562eff41d1771ab9adb795950d9900ed3\n"
+            "last_checked_revision": "2d58b1d144988dc0270de39b7af3476adb840c6c\n"
         },
         {
             "id": 1495,
@@ -201625,7 +201961,7 @@
                     "name": "create_llama"
                 }
             ],
-            "last_checked_revision": "bbc6760608c328f6bf8efb9e151634613911c6f1\n"
+            "last_checked_revision": "d450bd4995031cd26d0b447e4063e0b7556a71d0\n"
         },
         {
             "id": 1496,
@@ -201633,8 +201969,353 @@
             "description": "[ICML2024] Official PyTorch implementation of DoRA: Weight-Decomposed Low-Rank Adaptation",
             "stars": 234,
             "source_graph_repo_id": 63097094,
-            "dependencies": [],
-            "last_checked_revision": null
+            "dependencies": [
+                {
+                    "id": 3,
+                    "name": "fastapi"
+                },
+                {
+                    "id": 4,
+                    "name": "ray"
+                },
+                {
+                    "id": 11,
+                    "name": "transformers"
+                },
+                {
+                    "id": 12,
+                    "name": "pandas"
+                },
+                {
+                    "id": 13,
+                    "name": "pytest"
+                },
+                {
+                    "id": 14,
+                    "name": "numpy"
+                },
+                {
+                    "id": 15,
+                    "name": "torch"
+                },
+                {
+                    "id": 18,
+                    "name": "setuptools"
+                },
+                {
+                    "id": 19,
+                    "name": "requests"
+                },
+                {
+                    "id": 31,
+                    "name": "yaml"
+                },
+                {
+                    "id": 34,
+                    "name": "uvicorn"
+                },
+                {
+                    "id": 71,
+                    "name": "cv2"
+                },
+                {
+                    "id": 80,
+                    "name": "tensorflow"
+                },
+                {
+                    "id": 81,
+                    "name": "boto3"
+                },
+                {
+                    "id": 82,
+                    "name": "PIL"
+                },
+                {
+                    "id": 84,
+                    "name": "torchvision"
+                },
+                {
+                    "id": 87,
+                    "name": "tokenizers"
+                },
+                {
+                    "id": 94,
+                    "name": "clip"
+                },
+                {
+                    "id": 105,
+                    "name": "timm"
+                },
+                {
+                    "id": 111,
+                    "name": "einops"
+                },
+                {
+                    "id": 114,
+                    "name": "xformers"
+                },
+                {
+                    "id": 115,
+                    "name": "packaging"
+                },
+                {
+                    "id": 118,
+                    "name": "gradio"
+                },
+                {
+                    "id": 125,
+                    "name": "lora"
+                },
+                {
+                    "id": 127,
+                    "name": "tqdm"
+                },
+                {
+                    "id": 129,
+                    "name": "skimage"
+                },
+                {
+                    "id": 130,
+                    "name": "safetensors"
+                },
+                {
+                    "id": 145,
+                    "name": "fire"
+                },
+                {
+                    "id": 151,
+                    "name": "bitsandbytes"
+                },
+                {
+                    "id": 154,
+                    "name": "datasets"
+                },
+                {
+                    "id": 155,
+                    "name": "six"
+                },
+                {
+                    "id": 158,
+                    "name": "diffusers"
+                },
+                {
+                    "id": 161,
+                    "name": "matplotlib"
+                },
+                {
+                    "id": 177,
+                    "name": "h5py"
+                },
+                {
+                    "id": 178,
+                    "name": "peft"
+                },
+                {
+                    "id": 180,
+                    "name": "apex"
+                },
+                {
+                    "id": 182,
+                    "name": "wandb"
+                },
+                {
+                    "id": 183,
+                    "name": "openai"
+                },
+                {
+                    "id": 184,
+                    "name": "utils"
+                },
+                {
+                    "id": 185,
+                    "name": "huggingface_hub"
+                },
+                {
+                    "id": 188,
+                    "name": "flash_attn"
+                },
+                {
+                    "id": 189,
+                    "name": "accelerate"
+                },
+                {
+                    "id": 223,
+                    "name": "botocore"
+                },
+                {
+                    "id": 260,
+                    "name": "IPython"
+                },
+                {
+                    "id": 373,
+                    "name": "tests"
+                },
+                {
+                    "id": 429,
+                    "name": "wget"
+                },
+                {
+                    "id": 442,
+                    "name": "filelock"
+                },
+                {
+                    "id": 461,
+                    "name": "ftfy"
+                },
+                {
+                    "id": 479,
+                    "name": "regex"
+                },
+                {
+                    "id": 485,
+                    "name": "lmdb"
+                },
+                {
+                    "id": 516,
+                    "name": "shortuuid"
+                },
+                {
+                    "id": 519,
+                    "name": "sentencepiece"
+                },
+                {
+                    "id": 551,
+                    "name": "deepspeed"
+                },
+                {
+                    "id": 578,
+                    "name": "param"
+                },
+                {
+                    "id": 583,
+                    "name": "__main__"
+                },
+                {
+                    "id": 623,
+                    "name": "more_itertools"
+                },
+                {
+                    "id": 657,
+                    "name": "pycocotools"
+                },
+                {
+                    "id": 689,
+                    "name": "src"
+                },
+                {
+                    "id": 704,
+                    "name": "cog"
+                },
+                {
+                    "id": 723,
+                    "name": "editdistance"
+                },
+                {
+                    "id": 743,
+                    "name": "parameterized"
+                },
+                {
+                    "id": 1094,
+                    "name": "detectron2"
+                },
+                {
+                    "id": 1107,
+                    "name": "msgpack"
+                },
+                {
+                    "id": 1386,
+                    "name": "sacrebleu"
+                },
+                {
+                    "id": 1586,
+                    "name": "triton_pre_mlir"
+                },
+                {
+                    "id": 1913,
+                    "name": "numexpr"
+                },
+                {
+                    "id": 1970,
+                    "name": "msgpack_numpy"
+                },
+                {
+                    "id": 1973,
+                    "name": "lz4"
+                },
+                {
+                    "id": 2118,
+                    "name": "tokenization"
+                },
+                {
+                    "id": 2120,
+                    "name": "tasks"
+                },
+                {
+                    "id": 2433,
+                    "name": "pycocoevalcap"
+                },
+                {
+                    "id": 2990,
+                    "name": "tools"
+                },
+                {
+                    "id": 4274,
+                    "name": "llava"
+                },
+                {
+                    "id": 7992,
+                    "name": "adapters"
+                },
+                {
+                    "id": 8369,
+                    "name": "language_evaluation"
+                },
+                {
+                    "id": 8370,
+                    "name": "modeling_t5"
+                },
+                {
+                    "id": 8371,
+                    "name": "modeling_bart"
+                },
+                {
+                    "id": 8372,
+                    "name": "lxrt"
+                },
+                {
+                    "id": 8373,
+                    "name": "vit"
+                },
+                {
+                    "id": 8374,
+                    "name": "captioning"
+                },
+                {
+                    "id": 8375,
+                    "name": "h5_data"
+                },
+                {
+                    "id": 8376,
+                    "name": "classification_data"
+                },
+                {
+                    "id": 8377,
+                    "name": "pretrain"
+                },
+                {
+                    "id": 8378,
+                    "name": "vlm"
+                },
+                {
+                    "id": 8379,
+                    "name": "refer"
+                },
+                {
+                    "id": 8380,
+                    "name": "transormers"
+                }
+            ],
+            "last_checked_revision": "c7ebebee85c4404727b17dcb02e8b7c088dd082c\n"
         },
         {
             "id": 1497,
@@ -201790,7 +202471,7 @@
                     "name": "groq"
                 }
             ],
-            "last_checked_revision": "a97272a184f1c0bdca3304102ce399310c3977e9\n"
+            "last_checked_revision": "472221106c74d8f291c9fec56bc835d5eed034c7\n"
         },
         {
             "id": 1499,
@@ -201995,7 +202676,7 @@
                     "name": "wonderwords"
                 }
             ],
-            "last_checked_revision": "a8a797a06eed8eb871c5e20e734714926316b536\n"
+            "last_checked_revision": "9964f2d7c679c3c7220dd9af44b35c7136795d21\n"
         },
         {
             "id": 1502,
@@ -202109,7 +202790,7 @@
                     "name": "plivo"
                 }
             ],
-            "last_checked_revision": "5f9abcdf6d92f5a59daac97abd5c02b22b6f98be\n"
+            "last_checked_revision": "b0b996417516ee5e6bb105c0f6dcb44b5eac5e7a\n"
         },
         {
             "id": 1503,
@@ -203095,7 +203776,7 @@
                     "name": "transitions"
                 }
             ],
-            "last_checked_revision": "eff2ebc853e116be58d47125837c08419375c673\n"
+            "last_checked_revision": "8acb77f6b11ca370b38e985151c7a417602d0cb7\n"
         },
         {
             "id": 1512,
@@ -203327,7 +204008,7 @@
                     "name": "docker"
                 }
             ],
-            "last_checked_revision": "ee7c088ed6ba40843a9c1beea559e82e2170f6c7\n"
+            "last_checked_revision": "b3093a500e345b470cfb2c20d1a78b338f866281\n"
         },
         {
             "id": 1514,
